@@ -1,0 +1,349 @@
+(150) {Possession notices} 
+  (1) This section applies in relation to a possession notice which a landlord is required to give to a contract-holder under any of the following sections before making a possession claim—
+    (a) section 159 (in relation to a breach of contract by a contract-holder);
+    (b) section 161 (in relation to estate management grounds);
+    (c) section 166, 171 or 192 (in relation to a contract-holder's notice);
+    (d) section 182 or 188 (in relation to serious rent arrears under a standard contract).
+  (2) The notice must (in addition to specifying the ground on which the claim will be made)⁠—
+    (a) state the landlord's intention to make a possession claim,
+    (b) give particulars of the ground, and
+    (c) state the date after which the landlord is able to make a possession claim.
+  (3) This section is a fundamental provision which is incorporated as a term of all occupation contracts.
+
+(151) {Introductory standard contracts and prohibited conduct standard contracts: notices under sections 173 and 181} 
+  (1) Subsection (2) applies in relation to—
+    (a) a notice given under section 173 (landlord's notice) in connection with an introductory standard contract or a prohibited conduct standard contract;
+    (b) a possession notice given under section 181 (serious rent arrears) in connection with an introductory standard contract or a prohibited conduct standard contract.
+  (2) The notice must (in addition to complying with any other requirements under this Act) inform the contract-holder of the right to apply for a review under section 202 (review by landlord), and of the time by which the application must be made.
+  (3) This section is a fundamental provision which is incorporated as a term of all introductory standard contracts and prohibited conduct standard contracts.
+
+(168) {Contract-holder's notice} 
+  (1) The contract-holder under a periodic standard contract may end the contract by giving the landlord notice that he or she will give up possession of the dwelling on a date specified in the notice.
+  (2) This section is a fundamental provision which is incorporated as a term of all periodic standard contracts.
+
+(169) {Minimum notice period} 
+  (1) The date specified in a notice under section 168 may not be less than four weeks after the day on which the notice is given to the landlord.
+  (2) This section is a fundamental provision which is incorporated as a term of all periodic standard contracts.
+
+(170) {Recovery of possession} 
+  (1) If the contract-holder fails to give up possession of the dwelling on the date specified in a notice under section 168, the landlord may on that ground make a possession claim.
+  (2) Section 215 provides that if the court is satisfied that the ground is made out, it must make an order for possession of the dwelling (subject to any available defence based on the contract-holder's Convention rights).
+  (3) This section is a fundamental provision which is incorporated as a term of all periodic standard contracts.
+
+(171) {Restrictions on section 170} 
+  (1) Before making a possession claim on the ground in section 170 the landlord must give the contract-holder a possession notice specifying that ground.
+  (2) The landlord may make the possession claim on or after the day on which the landlord gives the contract-holder the possession notice.
+  (3) But the landlord may not make the possession claim after the end of the period of six months starting with that day.
+  (4) The landlord may not give the contract-holder a possession notice specifying the ground in section 170 after the end of the period of two months starting with the date specified in the notice under section 168 as the date on which the contract-holder would give up possession of the dwelling.
+  (5) This section is a fundamental provision which is incorporated as a term of all periodic standard contracts.
+
+(172) {Termination of contract on contract-holder's notice} 
+  (1) If the contract-holder gives up possession of the dwelling on or before the date specified in a notice under section 168 the contract ends on the date specified in the notice.
+  (2) If the contract-holder gives up possession of the dwelling after that date but in connection with the notice, the contract ends—
+    (a) on the day on which the contract-holder gives up possession of the dwelling, or
+    (b) if an order for possession is made, on the date determined in accordance with section 206.
+  (3) The notice ceases to have effect if, before the contract ends—
+    (a) the contract-holder withdraws the notice by giving further notice to the landlord, and
+    (b) the landlord does not object to the withdrawal in writing before the end of a reasonable period.
+  (4) This section is a fundamental provision which is incorporated as a term of all periodic standard contracts.
+
+(173) {Landlord's notice} 
+  (1) The landlord under a periodic standard contract may end the contract by giving the contract-holder notice that he or she must give up possession of the dwelling on a date specified in the notice.
+  (2) This section is a fundamental provision which is incorporated as a term of all periodic standard contracts.
+  (3) [repealed] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(174) {Minimum notice period} 
+  (1) The date specified in a notice under section 173 may not be less than six months after the day on which the notice is given to the contract-holder.
+  (2) This section is a fundamental provision which is incorporated as a term of all periodic standard contracts, except periodic standard contracts which—
+    (a) do not incorporate section 173 as a term of the contract, or
+    (b) are within Schedule 8A (whether or not they incorporate section 173 as a term of the contract).
+
+(174A) {Minimum notice period: periodic standard contracts within Schedule 8A} 
+  (1) If a periodic standard contract is within Schedule 8A, the date specified in a notice under section 173 may not be less than two months after the day on which the notice is given to the contract-holder.
+  (2) This section is a fundamental provision which is incorporated as a term of all periodic standard contracts which—
+    (a) incorporate section 173 as a term of the contract, and
+    (b) are within Schedule 8A.
+
+(175) {Restriction on section 173: notice may not be given until after the first six months of occupation} 
+  (1) The landlord may not give notice under section 173 before the end of the period of six months starting with the occupation date of the contract.
+  (2) If the contract is a substitute occupation contract, the landlord may not give notice under section 173 before the end of the period of six months starting with the occupation date of the original contract.
+  (3) For the purposes of subsection (2)—
+    (a) an occupation contract is a substitute occupation contract if—
+      (i) the occupation date of the contract falls immediately after the end of a preceding occupation contract,
+      (ii) immediately before the occupation date of the contract a contract-holder under the contract was a contract-holder under the preceding contract and a landlord under the contract was a landlord under the preceding contract, and
+      (iii) the contract relates to the same (or substantially the same) dwelling as the preceding contract, and
+    (b) “original contract” means—
+      (i) where the substitute occupation contract has an occupation date falling immediately after the end of a contract which is not a substitute occupation contract, the occupation contract which precedes the substitute occupation contract;
+      (ii) where there have been successive substitute occupation contracts, the occupation contract which preceded the first of the substitute occupation contracts.
+  (4) This section is a fundamental provision which is incorporated as a term of all periodic standard contracts, except periodic standard contracts which— ...
+    (a) do not incorporate section 173 as a term of the contract, or
+    (b) are within Schedule 9 (whether or not they incorporate section 173 as a term of the contract),
+
+(176) {Restrictions on giving notice under section 173: breaches of statutory obligations} Schedule 9A imposes restrictions on the giving of notice under section 173, related to breaches of certain statutory obligations.
+
+(177) {Restrictions on giving further notices under section 173} 
+  (1) Subsections (2) and (3) apply where—
+    (a) a landlord has given a contract-holder a notice under section 173 (“the first notice”), and
+    (b) the landlord has subsequently withdrawn the notice (see section 180(3)).
+  (2) The landlord may not give another notice under section 173 to the contract-holder before the end of the period of six months starting with the day on which the first notice was withdrawn, other than in accordance with subsection (3).
+  (3) The landlord may give one more notice under section 173 to the contract-holder during the period of 28 days starting with the day on which the first notice was given.
+  (4) Subsection (5) applies where—
+    (a) a landlord has given a contract-holder a notice under section 173, and
+    (b) the period for making a possession claim on the ground in section 178 has ended without the landlord having made a claim.
+  (5) The landlord may not give another notice under section 173 to the contract-holder before the end of the period of six months starting with the last day of the period before the end of which the landlord could have made the claim (see section 179(1)(b)).
+  (6) This section is a fundamental provision which is incorporated as a term of all periodic standard contracts which incorporate section 173 as a term of the contract.
+
+(177A) {Restriction on giving notice under section 173 following retaliatory possession claim} 
+  (1) Subsection (2) applies where—
+    (a) a landlord (having given a contract-holder a notice under section 173) has made a possession claim on the ground in section 178, and
+    (b) the court has refused to make an order for possession because it considered the claim to be a retaliatory claim (see section 217).
+  (2) The landlord may not give another notice under section 173 to the contract-holder before the end of the period of six months starting with the day on which the court refused to make an order for possession.
+  (3) This section is a fundamental provision which is incorporated as a term of all periodic standard contracts which incorporate section 173 as a term of the contract.
+
+(178) {Recovery of possession} 
+  (1) If the landlord gives the contract-holder a notice under section 173, the landlord may on that ground make a possession claim.
+  (2) Section 215 provides that if the court is satisfied that the ground is made out, it must make an order for possession of the dwelling, unless section 217 (retaliatory evictions: standard contracts) applies (and subject to any available defence based on the contract-holder's Convention rights).
+  (3) This section is a fundamental provision which is incorporated as a term of all periodic standard contracts.
+
+(179) {Restriction on section 178} 
+  (1) The landlord may not make a possession claim on the ground in section 178—
+    (a) before the date specified in the notice given by the landlord to the contract-holder under section 173, or
+    (b) after the end of the period of two months starting with that date.
+  (2) This section is a fundamental provision which is incorporated as a term of all periodic standard contracts.
+
+(180) {Termination of contract on landlord's notice} 
+  (1) If the contract-holder gives up possession of the dwelling on or before the date specified in a notice under section 173, the contract ends on the date specified in the notice.
+  (2) If the contract-holder gives up possession of the dwelling after that date but in connection with the notice, the contract ends—
+    (a) on the day on which the contract-holder gives up possession of the dwelling, or
+    (b) if an order for possession is made, on the date determined in accordance with section 206.
+  (3) The notice ceases to have effect if—
+    (a) before the contract ends, and during the period of 28 days starting with the day on which the notice was given, the landlord withdraws the notice by giving further notice to the contract-holder, or
+    (b) before the contract ends, and after the end of the period of 28 days starting with day on which the notice was given—
+      (i) the landlord withdraws the notice by giving further notice to the contract-holder, and
+      (ii) the contract-holder does not object to the withdrawal in writing before the end of a reasonable period.
+  (4) This section is a fundamental provision which is incorporated as a term of all periodic standard contracts.
+
+(181) {Serious rent arrears} 
+  (1) If the contract-holder under a periodic standard contract is seriously in arrears with his or her rent, the landlord may on that ground make a possession claim.
+  (2) The contract-holder is seriously in arrears with his or her rent—
+    (a) where the rental period is a week, a fortnight or four weeks, if at least eight weeks' rent is unpaid;
+    (b) where the rental period is a month, if at least two months' rent is unpaid;
+    (c) where the rental period is a quarter, if at least one quarter's rent is more than three months in arrears;
+    (d) where the rental period is a year, if at least 25% of the rent is more than three months in arrears.
+  (3) Section 216 provides that the court must (subject to any available defence based on the contract-holder's Convention rights) make an order for possession of the dwelling if it is satisfied that the contract-holder—
+    (a) was seriously in arrears with his or her rent on the day on which the landlord gave the contract-holder the possession notice, and
+    (b) is seriously in arrears with his or her rent on the day on which the court hears the possession claim.
+  (4) This section is a fundamental provision which is incorporated as a term of all periodic standard contracts.
+
+(182) {Restrictions on section 181} 
+  (1) Before making a possession claim on the ground in section 181, the landlord must give the contract-holder a possession notice specifying that ground.
+  (2) The landlord under a periodic standard contract that is not an introductory standard contract or a prohibited conduct standard contract may not make the claim—
+    (a) before the end of the period of 14 days starting with the day on which the landlord gives the contract-holder the possession notice, or
+    (b) after the end of the period of six months starting with that day.
+  (3) The landlord under an introductory standard contract or a prohibited conduct standard contract may not make the claim—
+    (a) before the end of the period of one month starting with the day on which the landlord gives the contract-holder the possession notice, or
+    (b) after the end of the period of six months starting with that day.
+  (4) Subsection (1) is a fundamental provision which is incorporated as a term of all periodic standard contracts, and—
+    (a) subsection (2) is a fundamental provision which is incorporated as a term of all periodic standard contracts that are not introductory standard contracts or prohibited conduct standard contracts;
+    (b) subsection (3) is a fundamental provision which is incorporated as a term only of introductory standard contracts and prohibited conduct standard contracts.
+
+(183) {Relevance of events under fixed term standard contract} 
+  (1) The landlord under a periodic standard contract which arises under section 184(2) (periodic standard contract arising at end of fixed term) may make a possession claim in reliance on— which the landlord gave to the contract-holder before the end of the fixed term contract.
+    (a) a possession notice, ...
+    (b) a notice under section 186,or
+    (c) a notice under a landlord's break clause,
+  (2) Sections 179 and 180—
+    (a) apply to a notice under section 186(1) as they apply to a notice under section 173, and
+    (b) apply to a possession claim made on the ground in section 186(5) in reliance on such a notice as they apply to a possession claim made on the ground in section 178 in reliance on a notice under section 173.
+  (3) In any possession notice the landlord gives to the contract-holder, the landlord may rely on events which occurred before the end of the fixed term standard contract.
+  (4) This section is a fundamental provision which is incorporated as a term of periodic standard contracts which arise under section 184(2).
+
+(184) {End of fixed term} 
+  (1) A fixed term standard contract ends at the end of the term for which it is made.
+  (2) If the contract-holder remains in occupation of the dwelling after the end of the term, the landlord and the contract-holder are to be treated as having made a new periodic standard contract in relation to the dwelling.
+  (3) The new contract—
+    (a) has an occupation date falling immediately after the end of the fixed term, and
+    (b) has rental periods that are the same as those for which rent was last payable under the fixed term contract.
+  (4) The fundamental and supplementary provisions applicable to periodic standard contracts are incorporated as terms of the new contract without modification.
+  (5) Subject to subsections (3) and (4), the new contract has the same terms as the fixed term contract immediately before it ended.
+  (6) A new occupation contract does not arise as described in subsection (2) if the landlord and the contract-holder have made a new occupation contract in relation to the same (or substantially the same) dwelling which has an occupation date falling immediately after the fixed term contract ends.
+  (7) If, before or on the occupation date of a new occupation contract arising as described in subsection (2) or (6)— the obligation is unenforceable or (as the case may be) the notice or document is of no effect.
+    (a) the contract-holder enters into an obligation to do an act which will cause the new contract to end, or
+    (b) the contract-holder gives any notice or other document that would, but for this subsection, cause the new contract to end,
+  (8) The requirement in section 39(1) (landlord must give contract-holder a contact address at start of contract) does not apply in relation to a periodic standard contract arising under subsection (2).
+
+(186) {Landlord's notice in connection with end of term of contract within Schedule 9B} 
+  (1) The landlord under a fixed term standard contract which is within Schedule 9B may, before or on the last day of the term for which the contract was made, give the contract-holder notice that he or she must give up possession of the dwelling on a date specified in the notice.
+  (2) [repealed] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+  (3) The specified date—
+    (a) may not be before the last day of the term for which the contract was made, and
+    (b) may not be less than two months after the day on which the notice is given to the contract-holder.
+  (4) [repealed] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+  (5) If the landlord gives the contract-holder a notice under subsection (1), the landlord may on that ground make a possession claim.
+  (6) Section 215 provides that if the court is satisfied that the ground is made out, it must make an order for possession of the dwelling (subject to any available defence based on the contract-holder's Convention rights).
+  (7) The landlord may not make a possession claim on that ground before the end of the fixed term standard contract.
+  (8) This section is a fundamental provision which is incorporated as a term of all fixed term standard contracts which are within Schedule 9B.
+
+(186A) {Restrictions on giving notice under section 186: breaches of statutory obligations} Schedule 9A imposes restrictions on the giving of notice under section 186, related to breaches of certain statutory obligations.
+
+(187) {Serious rent arrears} 
+  (1) If the contract-holder under a fixed term standard contract is seriously in arrears with his or her rent, the landlord may on that ground make a possession claim.
+  (2) The contract-holder is seriously in arrears with his or her rent—
+    (a) where the rental period is a week, a fortnight or four weeks, if at least eight weeks' rent is unpaid;
+    (b) where the rental period is a month, if at least two months' rent is unpaid;
+    (c) where the rental period is a quarter, if at least one quarter's rent is more than three months in arrears;
+    (d) where the rental period is a year, if at least 25% of the rent is more than three months in arrears.
+  (3) Section 216 provides that the court must (subject to any available defence based on the contract-holder's Convention rights) make an order for possession of the dwelling if it is satisfied that the contract-holder—
+    (a) was seriously in arrears with his or her rent on the day on which the landlord gave the contract-holder the possession notice, and
+    (b) is seriously in arrears with his or her rent on the day on which the court hears the possession claim.
+  (4) This section is a fundamental provision which is incorporated as a term of all fixed term standard contracts.
+
+(188) {Restrictions on section 187} 
+  (1) Before making a possession claim on the ground in section 187, the landlord must give the contract-holder a possession notice specifying that ground.
+  (2) The landlord may not make the claim—
+    (a) before the end of the period of 14 days starting with the day on which the landlord gives the contract-holder the possession notice, or
+    (b) after the end of the period of six months starting with that day.
+  (3) This section is a fundamental provision which is incorporated as a term of all fixed term standard contracts.
+
+(189) {Contract-holder's break clause} 
+  (1) A fixed term standard contract may contain a term enabling the contract-holder to end the contract before the end of the fixed term by giving the landlord notice that he or she will give up possession of the dwelling on a date specified in the notice.
+  (2) References in this Act to a contract-holder's break clause, in relation to a fixed term standard contract, are to the term mentioned in subsection (1).
+
+(190) {Minimum notice period} 
+  (1) The date specified in a notice under a contract-holder's break clause may not be less than four weeks after the day on which the notice is given to the landlord.
+  (2) This section is a fundamental provision which is incorporated as a term of all fixed term standard contracts with a contract-holder's break clause.
+
+(191) {Recovery of possession} 
+  (1) If a contract-holder fails to give up possession of the dwelling on the date specified in a notice under a contract-holder's break clause, the landlord may on that ground make a possession claim.
+  (2) Section 215 provides that if the court is satisfied that the ground is made out, it must make an order for possession of the dwelling (subject to any available defence based on the contract-holder's Convention rights).
+  (3) This section is a fundamental provision which is incorporated as a term of all fixed term standard contracts with a contract-holder's break clause.
+
+(192) {Restrictions on section 191} 
+  (1) Before making a possession claim on the ground in section 191 the landlord must give the contract-holder a possession notice specifying that ground.
+  (2) The landlord may make the possession claim on or after the day on which the landlord gives the contract-holder the possession notice.
+  (3) But the landlord may not make the possession claim after the end of the period of six months starting with that day.
+  (4) The landlord may not give the contract-holder a possession notice specifying the ground in section 191 after the end of the period of two months starting with the date specified in the notice under the contract-holder's break clause as the date on which the contract-holder would give up possession of the dwelling.
+  (5) This section is a fundamental provision which is incorporated as a term of all fixed term standard contracts with a contract-holder's break clause.
+
+(193) {Termination of contract under contract-holder's break clause} 
+  (1) If the contract-holder gives up possession of the dwelling on or before the date specified in a notice under the contract-holder's break clause, the contract ends on the date specified in the notice.
+  (2) If the contract-holder gives up possession of the dwelling after that date but in connection with the notice, the contract ends—
+    (a) on the day on which the contract-holder gives up possession of the dwelling, or
+    (b) if an order for possession is made, on the date determined in accordance with section 206.
+  (3) The notice ceases to have effect if, before the contract ends—
+    (a) the contract-holder withdraws the notice by further notice to the landlord, and
+    (b) the landlord does not object to the withdrawal in writing before the end of a reasonable period.
+  (4) This section is a fundamental provision which is incorporated as a term of all fixed term standard contracts with a contract-holder's break clause.
+
+(194) {Landlord's break clause} 
+  (1) A fixed term standard contract which is within subsection (1A) may contain a term enabling the landlord to end the contract before the end of the fixed term by giving the contract-holder notice that he or she must give up possession of the dwelling on a date specified in the notice.
+  (1A) A fixed term standard contract is within this subsection if—
+    (a) it is made for a term of two years or more, or
+    (b) it is within Schedule 9C (whether or not it is made for a term of two years or more).
+  (2) References in this Act to a landlord's break clause, in relation to a fixed term standard contract, are to the term mentioned in subsection (1).
+
+(195) {Minimum notice period} 
+  (1) The date specified in a notice under a landlord's break clause may not be less than six months after the day on which the notice is given to the contract-holder.
+  (2) This section is a fundamental provision which is incorporated as a term of all fixed term standard contracts, except fixed term standard contracts which—
+    (a) do not have a landlord's break clause, or
+    (b) are within Schedule 8A (whether or not they have a landlord's break clause).
+
+(195A) {Minimum notice period: fixed term standard contracts within Schedule 8A} 
+  (1) If a fixed term standard contract is within Schedule 8A, the date specified in a notice under a landlord's break clause may not be less than two months after the day on which the notice is given to the contract-holder.
+  (2) This section is a fundamental provision which is incorporated as a term of all fixed term standard contracts which—
+    (a) have a landlord's break clause, and
+    (b) are within Schedule 8A.
+
+(196) {Restriction on use of landlord's break clause until after the first 18 months of occupation} 
+  (1) The landlord may not give notice under a landlord's break clause before the end of the period of 18 months starting with the occupation date of the contract.
+  (2) [repealed] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+  (3) [repealed] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+  (4) This section is a fundamental provision which is incorporated as a term of all fixed term standard contracts, except fixed term standard contracts which— ...
+    (a) do not have a landlord's break clause, or
+    (b) are within Schedule 9 (whether or not they have a landlord's break clause),
+
+(197) {Restrictions on use of landlord's break clause: breaches of statutory obligations} Schedule 9A imposes restrictions on the giving of notice under a landlord's break clause, related to breaches of certain statutory obligations.
+
+(198) {Restriction on use of landlord's break clause following retaliatory possession claim} 
+  (1) Subsection (2) applies where—
+    (a) a landlord (having given a contract-holder a notice under a landlord's break clause) has made a possession claim on the ground in section 199, and
+    (b) the court has refused to make an order for possession because it considered the claim to be a retaliatory claim (see section 217).
+  (2) The landlord may not give another notice under a landlord's break clause to the contract-holder before the end of the period of six months starting with the day on which the court refused to make an order for possession.
+  (3) This section is a fundamental provision which is incorporated as a term of all fixed term standard contracts with a landlord's break clause.
+
+(199) {Recovery of possession} 
+  (1) If the landlord gives the contract-holder a notice under the landlord's break clause, the landlord may on that ground make a possession claim.
+  (2) Section 215 provides that if the court is satisfied that the ground is made out, it must make an order for possession of the dwelling, unless section 217 (retaliatory evictions) applies (and subject to any available defence based on the contract-holder's Convention rights).
+  (3) This section is a fundamental provision which is incorporated as a term of all fixed term standard contracts with a landlord's break clause.
+
+(200) {Restriction on section 199} 
+  (1) The landlord may not make a possession claim on the ground in section 199—
+    (a) before the date specified in the notice given by the landlord to the contract-holder under the landlord's break clause, or
+    (b) after the end of the period of two months starting with that date.
+  (2) This section is a fundamental provision which is incorporated as a term of all fixed term standard contracts with a landlord's break clause.
+
+(201) {Termination of contract under landlord's break clause} 
+  (1) If the contract-holder gives up possession of the dwelling on or before the date specified in a notice under the landlord's break clause, the contract ends on the date specified in the notice.
+  (2) If the contract-holder gives up possession of the dwelling after that date but in connection with the notice, the contract ends—
+    (a) on the day on which the contract-holder gives up possession of the dwelling, or
+    (b) if an order for possession is made, on the date determined in accordance with section 206.
+  (3) The notice ceases to have effect if—
+    (a) before the contract ends, and during the period of 28 days starting with the day on which the notice was given, the landlord withdraws the notice by giving further notice to the contract-holder, or
+    (b) before the contract ends, and after the end of the period of 28 days starting with the day on which the notice was given—
+      (i) the landlord withdraws the notice by giving further notice to the contract-holder, and
+      (ii) the contract-holder does not object to the withdrawal in writing before the end of a reasonable period.
+  (4) This section is a fundamental provision which is incorporated as a term of all fixed term standard contracts with a landlord's break clause.
+
+(204) {Possession claims} 
+  (1) The court may not hear a possession claim made by the landlord under an occupation contract—
+    (a) if the landlord has failed to act in accordance with whichever of the following provisions apply—
+      (i) [repealed] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+      (ii) section 159 (restrictions on making a possession claim following breach of contract);
+      (iii) section 161 (restrictions on making a possession claim on estate management grounds);
+      (iv) section 166 (restrictions on making a possession claim following contract-holder's notice: secure contracts);
+      (v) section 171 (restrictions on making a possession claim following contract-holder's notice: periodic standard contracts);
+      (vi) section 175 (restriction on giving landlord's notice under a periodic standard contract until after the first six months of occupation);
+      (vii) sections 177, 177A and 179 (restrictions relating to landlord's notice: periodic standard contracts);
+      (viii) section 182 (restrictions on making a possession claim following serious rent arrears: periodic standard contracts);
+      (ix) section 186 (restrictions relating to notice in connection with the end of fixed term);
+      (x) section 188 (restrictions on making a possession claim following serious rent arrears: fixed term standard contracts);
+      (xi) section 192 (restrictions on making a possession claim following use of contract-holder's break clause in a fixed term standard contract);
+      (xii) section 196 (restriction on use of landlord's break clause in a fixed term standard contract until after the first 18 months of occupation);
+      (xiii) sections ... 198 and 200 (restrictions relating to landlord's break clause in a fixed term standard contract);
+      (xiv) section 203 (review of a decision to give a notice requiring possession: introductory standard contracts and prohibited conduct standard contracts),
+      (xv) Schedule 9A (restrictions on giving notice under sections 173 and 186 and under a landlord's break clause: breach of statutory obligations), or
+    (b) if the landlord was required to give a possession notice and has failed to comply with section 150 or (in relation to an introductory standard contract or a prohibited conduct standard contract) section 151.
+  (2) Subsection (1) does not apply if the court considers it reasonable to dispense with the requirements mentioned in that subsection.
+  (3) Subsection (1) does not apply to an application for an order for possession against a sub-holder under section 65(2) (extended possession order).
+
+(215) {Notice grounds} 
+  (1) Subsection (2) applies if—
+    (a) the landlord under a standard contract makes a possession claim on the ground in section 170 or 191 (contract-holder's notice) or section 186 (landlord's notice in connection with end of fixed term), and
+    (b) the court is satisfied that the ground is made out.
+  (2) The court must make an order for possession of the dwelling (subject to any available defence based on the contract-holder's Convention rights).
+  (3) Subsection (4) applies if—
+    (a) the landlord under a standard contract makes a possession claim on the ground in section 178 or 199 (landlord's notice), and
+    (b) the court is satisfied that the ground is made out.
+  (4) The court must make an order for possession of the dwelling unless section 217 (retaliatory evictions) applies (and subject to any available defence based on the contract-holder's Convention rights).
+  (5) This section is subject to section 218 (review by the county court).
+
+(216) {Serious rent arrears grounds} 
+  (1) This section applies if the landlord under a standard contract makes a possession claim on the ground in section 181 or 187 (serious rent arrears).
+  (2) If the court is satisfied that the contract-holder— it must make an order for possession of the dwelling (subject to any available defence based on the contract-holder's Convention rights).
+    (a) was seriously in arrears with his or her rent on the day on which the landlord gave the contract-holder a possession notice, and
+    (b) is seriously in arrears with his or her rent on the day on which the court hears the possession claim,
+  (3) Section 181(2) or (as the case may be) section 187(2) applies for determining whether a contract-holder is seriously in arrears with his or her rent.
+  (4) This section is subject to section 218 (review by the county court).
+
+(217) {Retaliatory possession claims to avoid obligations to repair etc.} 
+  (1) This section applies if—
+    (a) a landlord under a standard contract makes a possession claim on the ground in section 178 or section 199 (landlord's notice), and
+    (b) the court considers that the claim is a retaliatory claim.
+  (2) The court may refuse to make an order for possession.
+  (3) A possession claim is a retaliatory claim if—
+    (a) the contract-holder has enforced or relied on the landlord's obligations under section 91 or 92, and
+    (b) the court is satisfied that the landlord has made the possession claim to avoid complying with those obligations.
+  (4) The Welsh Ministers may by regulations amend this section for the purpose of providing for further descriptions of retaliatory claim.
+
+(245) {Occupation date of an occupation contract} In this Act, the occupation date of an occupation contract is the day on which the contract-holder is entitled to begin occupying the dwelling.
+

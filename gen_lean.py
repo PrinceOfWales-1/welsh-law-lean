@@ -100,6 +100,8 @@ for r in allrefs:
 
 manifest = {'instruments': [], 'excluded': dict(excluded)}
 FAULTS = []
+EXTRA_MODULES = [m[:-5] for m in sorted(os.listdir(os.path.join(LEAN, "WelshLaw", "RentingHomes"))) if m.endswith(".lean")] if os.path.isdir(os.path.join(LEAN, "WelshLaw", "RentingHomes")) else []
+EXTRA_MODULES = ["RentingHomes." + m for m in EXTRA_MODULES]
 modules = []
 for inst in model:
     idx = IDX[inst]
@@ -195,7 +197,8 @@ for (m, n, inst, sp, tp, kind, stmt) in FAULTS:
 FL += ['', 'end WelshLaw.Faults', '']
 open(os.path.join(LEAN, 'WelshLaw', 'Faults.lean'), 'w', encoding='utf8').write('\n'.join(FL))
 open(os.path.join(LEAN, 'WelshLaw.lean'), 'w', encoding='utf8').write(
-    'import WelshLaw.Basic\n' + ''.join('import WelshLaw.Acts.%s\n' % m for m in modules) + 'import WelshLaw.Faults\n')
+    'import WelshLaw.Basic\n' + ''.join('import WelshLaw.Acts.%s\n' % m for m in modules) + 'import WelshLaw.Faults\nimport WelshLaw.Bilingual\n'
+    + ''.join('import WelshLaw.%s\n' % x for x in EXTRA_MODULES))
 open(os.path.join(LEAN, 'lakefile.toml'), 'w', encoding='utf8').write(
     'name = "WelshLaw"\nversion = "0.1.0"\ndefaultTargets = ["WelshLaw"]\n\n[[lean_lib]]\nname = "WelshLaw"\n')
 open(os.path.join(LEAN, 'lean-toolchain'), 'w').write('leanprover/lean4:v4.36.0\n')

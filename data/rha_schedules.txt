@@ -1,0 +1,280 @@
+(SCHEDULE 8A) 
+  (schedule/8A/crossheading/prohibited-conduct-standard-contracts) 
+    (1) A prohibited conduct standard contract.
+  (schedule/8A/crossheading/tenancies-and-licences-which-are-occupation-contracts-because-of-notice-given-under-part-2-of-schedule-2) 
+    (2) A standard contract which would not be an occupation contract but for a notice under paragraph 3 of Schedule 2 (holiday accommodation; care institutions; temporary expedients; shared accommodation).
+  (schedule/8A/crossheading/accommodation-for-students-in-higher-education) 
+    (3) 
+      (1) A standard contract where—
+        (a) the landlord is a higher education institution, and
+        (b) the right to occupy is conferred for the purpose of enabling the contract-holder to attend a course of study at that institution, or at another higher education institution (whether or not the right to occupy is also conferred for another purpose).
+      (2) “Higher education institution” means an institution in the higher education sector (within the meaning of section 91(5) of the Further and Higher Education Act 1992 (c. 13)).
+  (schedule/8A/crossheading/supported-accommodation) 
+    (4) A supported standard contract.
+  (schedule/8A/crossheading/accommodation-for-asylum-seekers-etc) 
+    (5) [repealed] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+  (schedule/8A/crossheading/accommodation-for-homeless-persons) 
+    (6) A standard contract made as described in paragraph 11 or 12 of Schedule 2 (accommodation for homeless persons).
+  (schedule/8A/crossheading/service-occupancy) 
+    (7) A standard contract where the contract-holder is required by his or her contract of employment to occupy the dwelling.
+  (schedule/8A/crossheading/service-occupancy-police) 
+    (8) A standard contract where—
+      (a) the contract-holder is a member of a police force, and
+      (b) the dwelling is provided for the contract-holder free of rent under regulations made under section 50 of the Police Act 1996 (c. 16) (general regulations as to government, administration and conditions of service).
+  (schedule/8A/crossheading/service-occupancy-fire-and-rescue-services) 
+    (9) A standard contract where—
+      (a) the contract-holder is an employee of a fire and rescue authority,
+      (b) the contract-holder's contract of employment requires him or her to live in close proximity to a particular fire station, and
+      (c) the dwelling is provided to him or her by the fire and rescue authority in consequence of that requirement.
+  (schedule/8A/crossheading/temporary-accommodation-land-acquired-for-development) 
+    (10) 
+      (1) A standard contract where—
+        (a) the land the dwelling is on (including any land occupied together with the dwelling other than agricultural land exceeding 0.809 hectares) is, or is part of, land which has been acquired for development, and
+        (b) the dwelling is used by the landlord as temporary housing accommodation pending development of the land.
+      (2) “Development” has the meaning given by section 55 of the Town and Country Planning Act 1990 (c. 8).
+  (schedule/8A/crossheading/temporary-accommodation-shortterm-arrangements) 
+    (11) A standard contract where—
+      (a) the dwelling has been let to the landlord with vacant possession for use as temporary housing accommodation,
+      (b) the terms on which it has been let include provision for the lessor to obtain vacant possession from the landlord at the end of a specified period or when required by the lessor,
+      (c) the lessor is not a community landlord, and
+      (d) the landlord has no interest in the dwelling other than under the lease in question or as mortgagor.
+  (schedule/8A/crossheading/temporary-accommodation-accommodation-during-works) 
+    (12) 
+      (1) A standard contract where—
+        (a) the dwelling (the “temporary dwelling”) has been made available for occupation by the contract-holder while works are carried out on the dwelling previously occupied by the contract-holder as a home,
+        (b) the landlord of the temporary dwelling is not the same as the landlord of the dwelling previously occupied by the contract-holder (the “old dwelling”), and
+        (c) the contract-holder was not a contract-holder under a secure contract of the old dwelling at the time when the contract-holder ceased to occupy it as a home.
+      (2) In this paragraph, references to the contract-holder include references to the contract-holder's predecessor.
+      (3) For the purposes of sub-paragraph (2), a person is a predecessor of a contract-holder under a standard contract if that person was an earlier contract-holder under the same contract.
+  (schedule/8A/crossheading/power-to-amend-schedule) 
+    (13) The Welsh Ministers may by regulations amend this Schedule.
+
+(SCHEDULE 9) 
+  (schedule/9/crossheading/prohibited-conduct-standard-contracts) 
+    (1) A prohibited conduct standard contract.
+  (schedule/9/crossheading/tenancies-and-licences-which-are-occupation-contracts-because-of-notice-given-under-part-2-of-schedule-2) 
+    (2) A standard contract which would not be an occupation contract but for a notice under paragraph 3 of Schedule 2 (holiday accommodation; care institutions; temporary expedients; shared accommodation).
+  (schedule/9/crossheading/supported-accommodation) 
+    (3) A supported standard contract.
+  (schedule/9/crossheading/accommodation-for-asylum-seekers) 
+    (4) [repealed] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+  (schedule/9/crossheading/accommodation-for-displaced-persons) 
+    (5) [repealed] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+  (schedule/9/crossheading/accommodation-for-homeless-persons) 
+    (6) A standard contract made as described in paragraph 11 or 12 of Schedule 2 (accommodation for homeless persons).
+  (schedule/9/crossheading/service-occupancy) 
+    (7) A standard contract where the contract-holder is required by his or her contract of employment to occupy the dwelling.
+  (schedule/9/crossheading/service-occupancy-police) 
+    (8) A standard contract where—
+      (a) the contract-holder is a member of a police force, and
+      (b) the dwelling is provided for the contract-holder free of rent under regulations made under section 50 of the Police Act 1996 (c. 16) (general regulations as to government, administration and conditions of service).
+  (schedule/9/crossheading/service-occupancy-fire-and-rescue-services) 
+    (9) A standard contract where—
+      (a) the contract-holder is an employee of a fire and rescue authority,
+      (b) the contract-holder's contract of employment requires him or her to live in close proximity to a particular fire station, and
+      (c) the dwelling is provided to him or her by the fire and rescue authority in consequence of that requirement.
+  (schedule/9/crossheading/temporary-accommodation-land-acquired-for-development) 
+    (10) 
+      (1) A standard contract where—
+        (a) the land the dwelling is on (including any land occupied together with the dwelling other than agricultural land exceeding 0.809 hectares) is, or is part of, land which has been acquired for development, and
+        (b) the dwelling is used by the landlord as temporary housing accommodation pending development of the land.
+      (2) “Development” has the meaning given by section 55 of the Town and Country Planning Act 1990 (c. 8).
+  (schedule/9/crossheading/temporary-accommodation-shortterm-arrangements) 
+    (11) A standard contract where—
+      (a) the dwelling has been let to the landlord with vacant possession for use as temporary housing accommodation,
+      (b) the terms on which it has been let include provision for the lessor to obtain vacant possession from the landlord at the end of a specified period or when required by the lessor,
+      (c) the lessor is not a community landlord, and
+      (d) the landlord has no interest in the dwelling other than under the lease in question or as mortgagor.
+  (schedule/9/crossheading/temporary-accommodation-accommodation-during-works) 
+    (12) 
+      (1) A standard contract where—
+        (a) the dwelling (the “temporary dwelling”) has been made available for occupation by the contract-holder while works are carried out on the dwelling previously occupied by the contract-holder as a home,
+        (b) the landlord of the temporary dwelling is not the same as the landlord of the dwelling previously occupied by the contract-holder (the “old dwelling”), and
+        (c) the contract-holder was not a contract-holder under a secure contract of the old dwelling at the time when the contract-holder ceased to occupy it as a home.
+      (2) In this paragraph, references to the contract-holder include references to the contract-holder's predecessor.
+      (3) For the purposes of sub-paragraph (2), a person is a predecessor of a contract-holder under a standard contract if that person was an earlier contract-holder under the same contract.
+  (schedule/9/crossheading/power-to-amend-schedule) 
+    (13) The Welsh Ministers may by regulations amend this Schedule.
+
+(SCHEDULE 9A) 
+  (PART 1) 
+    (schedule/9A/part/1/crossheading/failure-to-provide-written-statement) 
+      (1) 
+        (1) This paragraph is incorporated as a term of all standard contracts which—
+          (a) are mentioned in paragraph 7(1), and
+          (b) incorporate section 31.
+        (2) A landlord may not give notice at a time when—
+          (a) the contract-holder has not been given a written statement of the contract under section 31(1) (requirement to provide written statement at the start of a contract), or
+          (b) the landlord is aware that the identity of the contract-holder has changed, and the new contract-holder has not been given a written statement of the contract under section 31(2) (requirement to give written statement to a new contract-holder).
+    (schedule/9A/part/1/crossheading/six-month-restriction-following-failure-to-provide-written-statement-within-the-period-specified-in-section-31) 
+      (2) 
+        (1) This paragraph is incorporated as a term of all standard contracts which—
+          (a) are mentioned in paragraph 7(1), and
+          (b) incorporate section 31.
+        (2) A landlord who has failed to comply with section 31(1) or (2) may not give notice during the period of six months starting with the day on which the landlord gave a written statement of the contract to the contract-holder.
+    (schedule/9A/part/1/crossheading/failure-to-provide-information) 
+      (3) 
+        (1) This paragraph is incorporated as a term of all standard contracts which—
+          (a) are mentioned in paragraph 7(1), and
+          (b) incorporate section 39.
+        (2) A landlord may not give notice at a time when the landlord has not provided a notice required under section 39 (duty to provide information).
+    (schedule/9A/part/1/crossheading/failure-to-provide-valid-energy-performance-certificate) 
+      (3A) 
+        (1) This paragraph is incorporated as a term of all standard contracts which—
+          (a) are mentioned in paragraph 7(1), and
+          (b) relate to a dwelling in relation to which regulation 6(5) of the EPB Regulations (requirement to give tenant a valid energy performance certificate) applies.
+        (2) A landlord may not give notice at a time when the landlord has not complied with regulation 6(5) of the EPB Regulations.
+        (3) For the purposes of this paragraph, it does not matter when the valid energy performance certificate was given (and nothing in this paragraph requires that a new energy performance certificate be given to a contract-holder when a certificate given to that contract-holder in compliance with that regulation ceases to be valid under the EPB Regulations).
+        (4) In this paragraph— “the EPB Regulations” (“y Rheoliadau PYA”) means the Energy Performance of Buildings (England and Wales) Regulations 2012 (S.I. 2012/3118); “valid energy performance certificate” (“tystysgrif perfformiad ynni ddilys”) is to be interpreted in accordance with the EPB Regulations.
+    (schedule/9A/part/1/crossheading/breach-of-security-and-deposit-requirements) 
+      (4) 
+        (1) A landlord may not give notice at a time when security required by the landlord in connection with the contract in a form not permitted by section 43 has not been returned to the person by whom it was given.
+        (2) A landlord may not give a notice at a time when any of sub-paragraphs (3) to (5) apply unless—
+          (a) a deposit paid in connection with the contract has been returned to the contract-holder (or any person who paid the deposit on the contract-holder's behalf) either in full or with such deduction as may have been agreed, or
+          (b) an application to the county court has been made under paragraph 2 of Schedule 5 and has been determined by the county court, withdrawn, or settled by agreement between the parties.
+        (3) This sub-paragraph applies if a deposit has been paid in connection with the contract but the initial requirements of an authorised deposit scheme have not been complied with.
+        (4) This sub-paragraph applies if a deposit has been paid in connection with the contract but the landlord has not provided the information required by section 45(2)(b).
+        (5) This sub-paragraph applies if a deposit paid in connection with the contract is not being held in accordance with an authorised deposit scheme.
+        (6) Sub-paragraph (1) is only incorporated as a term of a contract mentioned in paragraph 7(1) which incorporates section 43.
+    (schedule/9A/part/1/crossheading/prohibited-payments-and-holding-deposits-under-the-renting-homes-fees-etc-wales-act-2019-anaw-2) 
+      (5) 
+        (1) A landlord may not give a notice at a time when—
+          (a) a prohibited payment (within the meaning of the Renting Homes (Fees, Discrimination etc.) (Wales) Act 2019) has been made in relation to the contract as described in section 2 or 3 of that Act, and
+          (b) that prohibited payment has not been repaid.
+        (2) A landlord may not give a notice at a time when—
+          (a) a holding deposit (within the meaning of the Renting Homes (Fees, Discrimination etc.) (Wales) Act 2019) paid in relation to the contract has not been repaid, and
+          (b) the failure to repay the deposit amounts to a breach of the requirements of Schedule 2 to that Act.
+        (3) In determining for the purposes of this paragraph whether a prohibited payment or a holding deposit has been repaid, the payment or deposit is to be treated as having been repaid to the extent (if any) that it has been applied towards either or both of the following⁠—
+          (a) a payment of rent under the contract;
+          (b) a payment required as security in respect of the contract.
+    (schedule/9A/part/1/crossheading/failure-to-ensure-that-working-smoke-alarms-and-carbon-monoxide-alarms-are-installed) 
+      (5A) 
+        (1) This paragraph is incorporated as a term of all standard contracts—
+          (a) which are mentioned in paragraph 7(1), and
+          (b) in relation to which regulation 5 of the Renting Homes (Fitness for Human Habitation) (Wales) Regulations 2022 (S.I. 2022/6 (W. 4)) (“the Fitness for Human Habitation Regulations”) applies.
+        (2) A landlord may not give notice at a time when—
+          (a) the dwelling is treated as unfit for human habitation by virtue of regulation 5(3) of the Fitness for Human Habitation Regulations (failure to ensure that working smoke alarms and, in certain circumstances, carbon monoxide alarms are installed in a dwelling), and
+          (b) as a result, the landlord is required under Part 4 of this Act to take steps to stop the dwelling from being treated as unfit for human habitation by virtue of that regulation.
+    (schedule/9A/part/1/crossheading/failure-to-supply-electrical-condition-report-etc) 
+      (5B) 
+        (1) This paragraph is incorporated as a term of all standard contracts—
+          (a) which are mentioned in paragraph 7(1), and
+          (b) in relation to which regulation 6 of the Renting Homes (Fitness for Human Habitation) (Wales) Regulations 2022 (S.I. 2022/6 (W. 4)) (“the Fitness for Human Habitation Regulations”) applies.
+        (2) A landlord may not give notice at a time when—
+          (a) the dwelling is treated as unfit for human habitation by virtue of regulation 6(6) of the Fitness for Human Habitation Regulations (failure to obtain an electrical condition report, or to give the contract holder such a report or written confirmation of certain other electrical work), and
+          (b) as a result, the landlord is required under Part 4 of this Act to take steps to stop the dwelling from being treated as unfit for human habitation by virtue of that regulation.
+    (schedule/9A/part/1/crossheading/failure-to-provide-gas-safety-report-to-contractholder) 
+      (5C) 
+        (1) This paragraph is incorporated as a term of all standard contracts—
+          (a) which are mentioned in paragraph 7(1), and
+          (b) in relation to which regulation 36 of the Gas Safety Regulations applies.
+        (2) A landlord may not give notice at a time when the landlord has not complied with regulation 36(6) or (as the case may be) (7) of the Gas Safety Regulations (requirement to provide or display report on safety etc. of gas installations).
+        (3) For the purposes of sub-paragraph (2), a landlord who has not complied with regulation 36(6) or (7) of the Gas Safety Regulations is to be treated as in compliance with the provision in question at any time when—
+          (a) the landlord has ensured that the contract-holder has been given, or (as the case may be) there is displayed in a prominent position in the dwelling, a copy of a gas safety record, and
+          (b) that record is valid.
+        (4) For the purposes of sub-paragraph (3), a gas safety record is valid until the end of the period within which the appliance or flue to which the record relates is required, under the Gas Safety Regulations, to again be subjected to a check for safety.
+        (5) In this paragraph— “check for safety” (“gwiriad diogelwch”) means a check for safety carried out in accordance with regulation 36(3) of the Gas Safety Regulations; “gas safety record” (“cofnod diogelwch nwy”) means a record made pursuant to the requirements of regulation 36(3)(c) of the Gas Safety Regulations; “Gas Safety Regulations” (“Rheoliadau Diogelwch Nwy”) means the Gas Safety (Installation and Use) Regulations 1998 (S.I. 1998/2451).
+    (schedule/9A/part/1/crossheading/meaning-of-notice) 
+      (6) In this Schedule, “notice” means notice under—
+        (a) section 173 (landlord's notice under a periodic standard contract);
+        (b) section 186 (landlord's notice in connection with end of fixed term);
+        (c) a landlord's break clause in a fixed term standard contract.
+  (PART 2) 
+    (schedule/9A/part/2/crossheading/fundamental-provision) 
+      (7) 
+        (1) Part 1 of this Schedule is a fundamental provision which is , subject to any provision to the contrary in Part 1, incorporated as a term of all—
+          (a) periodic standard contracts which incorporate section 173 as a term of the contract,
+          (b) fixed term standard contracts which incorporate section 186 as a term of the contract, and
+          (c) fixed term standard contracts which have a landlord's break clause.
+        (2) Section 20 provides that Part 1 of this Schedule—
+          (a) must be incorporated, and
+          (b) must not be incorporated with modifications.
+    (schedule/9A/part/2/crossheading/power-to-amend-schedule) 
+      (8) The Welsh Ministers may by regulations amend this Schedule.
+
+(SCHEDULE 9B) 
+  (schedule/9B/crossheading/tenancies-and-licences-which-are-occupation-contracts-because-of-notice-given-under-part-2-of-schedule-2) 
+    (1) A standard contract which would not be an occupation contract but for a notice under paragraph 3 of Schedule 2 (holiday accommodation; care institutions; temporary expedients; shared accommodation).
+  (schedule/9B/crossheading/supported-accommodation) 
+    (2) A supported standard contract.
+  (schedule/9B/crossheading/accommodation-for-asylum-seekers-etc) 
+    (3.) [repealed] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+  (schedule/9B/crossheading/accommodation-for-homeless-persons) 
+    (4) A standard contract made as described in paragraph 11 or 12 of Schedule 2 (accommodation for homeless persons).
+  (schedule/9B/crossheading/service-occupancy) 
+    (5) A standard contract where the contract-holder is required by his or her contract of employment to occupy the dwelling.
+  (schedule/9B/crossheading/service-occupancy-police) 
+    (6) A standard contract where—
+      (a) the contract-holder is a member of a police force, and
+      (b) the dwelling is provided for the contract-holder free of rent under regulations made under section 50 of the Police Act 1996 (c. 16) (general regulations as to government, administration and conditions of service).
+  (schedule/9B/crossheading/service-occupancy-fire-and-rescue-services) 
+    (7) A standard contract where—
+      (a) the contract-holder is an employee of a fire and rescue authority,
+      (b) the contract-holder's contract of employment requires him or her to live in close proximity to a particular fire station, and
+      (c) the dwelling is provided to him or her by the fire and rescue authority in consequence of that requirement.
+  (schedule/9B/crossheading/temporary-accommodation-land-acquired-for-development) 
+    (8) 
+      (1) A standard contract where—
+        (a) the land the dwelling is on (including any land occupied together with the dwelling other than agricultural land exceeding 0.809 hectares) is, or is part of, land which has been acquired for development, and
+        (b) the dwelling is used by the landlord as temporary housing accommodation pending development of the land.
+      (2) “Development” has the meaning given by section 55 of the Town and Country Planning Act 1990 (c. 8).
+  (schedule/9B/crossheading/temporary-accommodation-shortterm-arrangements) 
+    (9) A standard contract where—
+      (a) the dwelling has been let to the landlord with vacant possession for use as temporary housing accommodation,
+      (b) the terms on which it has been let include provision for the lessor to obtain vacant possession from the landlord at the end of a specified period or when required by the lessor,
+      (c) the lessor is not a community landlord, and
+      (d) the landlord has no interest in the dwelling other than under the lease in question or as mortgagor.
+  (schedule/9B/crossheading/temporary-accommodation-accommodation-during-works) 
+    (10) 
+      (1) A standard contract where—
+        (a) the dwelling (the “temporary dwelling”) has been made available for occupation by the contract-holder while works are carried out on the dwelling previously occupied by the contract-holder as a home,
+        (b) the landlord of the temporary dwelling is not the same as the landlord of the dwelling previously occupied by the contract-holder (the “old dwelling”), and
+        (c) the contract-holder was not a contract-holder under a secure contract of the old dwelling at the time when the contract-holder ceased to occupy it as a home.
+      (2) In this paragraph, references to the contract-holder include references to the contract-holder's predecessor.
+      (3) For the purposes of sub-paragraph (2), a person is a predecessor of a contract-holder under a standard contract if that person was an earlier contract-holder under the same contract.
+  (schedule/9B/crossheading/power-to-amend-schedule) 
+    (11) The Welsh Ministers may by regulations amend this Schedule.
+
+(SCHEDULE 9C) 
+  (schedule/9C/crossheading/tenancies-and-licences-which-are-occupation-contracts-because-of-notice-given-under-part-2-of-schedule-2) 
+    (1) A standard contract which would not be an occupation contract but for a notice under paragraph 3 of Schedule 2 (holiday accommodation; care institutions; temporary expedients; shared accommodation).
+  (schedule/9C/crossheading/supported-accommodation) 
+    (2) A supported standard contract.
+  (schedule/9C/crossheading/accommodation-for-asylum-seekers-etc) 
+    (3.) [repealed] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+  (schedule/9C/crossheading/accommodation-for-homeless-persons) 
+    (4) A standard contract made as described in paragraph 11 or 12 of Schedule 2 (accommodation for homeless persons).
+  (schedule/9C/crossheading/service-occupancy) 
+    (5) A standard contract where the contract-holder is required by his or her contract of employment to occupy the dwelling.
+  (schedule/9C/crossheading/service-occupancy-police) 
+    (6) A standard contract where—
+      (a) the contract-holder is a member of a police force, and
+      (b) the dwelling is provided for the contract-holder free of rent under regulations made under section 50 of the Police Act 1996 (c. 16) (general regulations as to government, administration and conditions of service).
+  (schedule/9C/crossheading/service-occupancy-fire-and-rescue-services) 
+    (7) A standard contract where—
+      (a) the contract-holder is an employee of a fire and rescue authority,
+      (b) the contract-holder's contract of employment requires him or her to live in close proximity to a particular fire station, and
+      (c) the dwelling is provided to him or her by the fire and rescue authority in consequence of that requirement.
+  (schedule/9C/crossheading/temporary-accommodation-land-acquired-for-development) 
+    (8) 
+      (1) A standard contract where—
+        (a) the land the dwelling is on (including any land occupied together with the dwelling other than agricultural land exceeding 0.809 hectares) is, or is part of, land which has been acquired for development, and
+        (b) the dwelling is used by the landlord as temporary housing accommodation pending development of the land.
+      (2) “Development” has the meaning given by section 55 of the Town and Country Planning Act 1990 (c. 8).
+  (schedule/9C/crossheading/temporary-accommodation-shortterm-arrangements) 
+    (9) A standard contract where—
+      (a) the dwelling has been let to the landlord with vacant possession for use as temporary housing accommodation,
+      (b) the terms on which it has been let include provision for the lessor to obtain vacant possession from the landlord at the end of a specified period or when required by the lessor,
+      (c) the lessor is not a community landlord, and
+      (d) the landlord has no interest in the dwelling other than under the lease in question or as mortgagor.
+  (schedule/9C/crossheading/temporary-accommodation-accommodation-during-works) 
+    (10) 
+      (1) A standard contract where—
+        (a) the dwelling (the “temporary dwelling”) has been made available for occupation by the contract-holder while works are carried out on the dwelling previously occupied by the contract-holder as a home,
+        (b) the landlord of the temporary dwelling is not the same as the landlord of the dwelling previously occupied by the contract-holder (the “old dwelling”), and
+        (c) the contract-holder was not a contract-holder under a secure contract of the old dwelling at the time when the contract-holder ceased to occupy it as a home.
+      (2) In this paragraph, references to the contract-holder include references to the contract-holder's predecessor.
+      (3) For the purposes of sub-paragraph (2), a person is a predecessor of a contract-holder under a standard contract if that person was an earlier contract-holder under the same contract.
+  (schedule/9C/crossheading/power-to-amend-schedule) 
+    (11) The Welsh Ministers may by regulations amend this Schedule.
+

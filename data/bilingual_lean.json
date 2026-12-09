@@ -1,0 +1,92 @@
+[
+ {
+  "name": "buildingSafety_s117_6_c",
+  "inst": "asc/2026/5",
+  "path": "section/117/6/c",
+  "kind": "num",
+  "why": "English date 20 February 2026; Welsh 14 Chwefror 2022",
+  "en": "“the relevant time” means the beginning of 20 February 2026;",
+  "cy": "ystyr “yr adeg berthnasol” yw dechrau 14 Chwefror 2022;"
+ },
+ {
+  "name": "busServices_s37_2_a",
+  "inst": "asc/2026/2",
+  "path": "section/37/2/a",
+  "kind": "num",
+  "why": "English cites the Pensions Act 2004; Welsh Deddf Pensiynau 2024",
+  "en": "must also make provision for that relevant transfer to be treated as being a relevant transfer within the meaning of TUPE for the purposes of sections 257 and 258 of the Pensions Act 2004, and any regulations made under section 258 of that Act;",
+  "cy": "rhaid iddynt hefyd wneud darpariaeth i’r trosglwyddiad perthnasol hwnnw gael ei drin fel pe bai’n drosglwyddiad perthnasol, o fewn yr ystyr a roddir i “relevant transfer” yn Rheoliadau TUPE, at ddibenion adrannau 257 a 258 o Ddeddf Pensiynau 2024, ac unrhyw reoliadau a wneir o dan adran 258 o’r Ddeddf honno;"
+ },
+ {
+  "name": "healthyEating_s9",
+  "inst": "mwa/2009/3",
+  "path": "section/9",
+  "kind": "num",
+  "why": "English “section 4”; Welsh “adran 7”",
+  "en": "Any regulations made under section 114A of the 1998 Act by the Assembly constituted by the Government of Wales Act 1998 or by the Welsh Ministers or which have effect as if made under that section by virtue of section 86(3) of the Education and Inspections Act 2006 and which have effect immediately before the commencement of this section have effect in relation to Wales after that commencement as if made by the Welsh Ministers under section 4 of this Measure.",
+  "cy": "Mae unrhyw reoliadau a wnaed o dan adran 114A o Ddeddf 1998 gan y Cynulliad a gyfansoddwyd gan Ddeddf Llywodraeth Cymru 1998 neu gan Weinidogion Cymru neu sy'n effeithiol fel pe baent wedi'u gwneud o dan yr adran honno yn rhinwedd adran 86(3) o Ddeddf Addysg ac Arolygiadau 2006 ac sy'n effeithiol yn union cyn i'r adran hon gychwyn yn effeithiol o ran Cymru ar ôl iddi gychwyn fel pe baent wedi'u gwneud gan Weinidogion Cymru o dan adran 7 o'r Mesur hwn."
+ },
+ {
+  "name": "remuneration_sch2_para6",
+  "inst": "mwa/2010/4",
+  "path": "schedule/2/paragraph/6",
+  "kind": "num",
+  "why": "English “Paragraph 5 … section 4”; Welsh “paragraff 3 … adran 3”",
+  "en": "Paragraph 5 does not apply if it appears to the Assembly Commission that the person in question is disqualified from membership of the Board under section 4.",
+  "cy": "Nid yw paragraff 3 yn gymwys os yw'n ymddangos i Gomisiwn y Cynulliad fod y person o dan sylw wedi'i anghymhwyso rhag bod yn aelod o'r Bwrdd o dan adran 3."
+ },
+ {
+  "name": "aln_s12_2_c",
+  "inst": "anaw/2018/2",
+  "path": "section/12/2/c",
+  "kind": "num",
+  "why": "English s36(1) Children and Families Act 2014; Welsh adran 39(1)",
+  "en": "the governing body requests a local authority in England to secure an assessment under section 36(1) of the Children and Families Act 2014 (c. 6) and, by virtue of the request or otherwise, the authority is responsible for the child or young person (within the meaning given by section 24(1) of that Act);",
+  "cy": "bod y corff llywodraethu yn gofyn i awdurdod lleol yn Lloegr sicrhau asesiad o dan adran 39(1) o Ddeddf Plant a Theuluoedd 2014 (p. 6) a bod yr awdurdod, yn rhinwedd y cais neu fel arall, yn gyfrifol am y plentyn neu’r person ifanc (o fewn yr ystyr a roddir gan adran 24(1) o’r Ddeddf honno);"
+ },
+ {
+  "name": "tertiary_s143_4_c",
+  "inst": "asc/2022/1",
+  "path": "section/143/4/c",
+  "kind": "num",
+  "why": "English 94(3); Welsh 94(4)",
+  "en": "from Part 3, sections 88(3), 94(3) and (7)(b), 98(2), 99(6), 104(5) and 105(4);",
+  "cy": "o Ran 3, adrannau 88(3), 94(4) a (7)(b), 98(2), 99(6), 104(5) a 105(4);"
+ },
+ {
+  "name": "mobileHomes_sch2_para32_4",
+  "inst": "anaw/2013/6",
+  "path": "schedule/2/paragraph/32/4",
+  "kind": "num",
+  "why": "English sub-paragraph (3) or (2); Welsh (1) neu (2)",
+  "en": "Unless the occupier has agreed otherwise, the owner may enter the pitch for a reason other than one specified in sub-paragraph (3) or (2) only if the owner has given the occupier at least 14 clear days’ written notice of the date, time and reason for the visit.",
+  "cy": "Oni bai bod y meddiannydd wedi cytuno fel arall, caiff y perchennog fynd i’r llain am reswm heblaw’r un a bennir yn is-baragraff (1) neu (2) dim ond os yw’r perchennog wedi rhoi o leiaf 14 o ddiwrnodau clir o hysbysiad ysgrifenedig o ddyddiad ac amser yr ymweliad a’r rheswm drosto."
+ },
+ {
+  "name": "lgFinance_s21",
+  "inst": "asc/2024/6",
+  "path": "section/21",
+  "kind": "num",
+  "why": "Welsh glosses the 1988 Act as “the 1998 Act”",
+  "en": "In this Act— “the 1988 Act” (“Deddf 1988”) has the meaning given by section 1(1); “the 1992 Act” (“Deddf 1992”) has the meaning given by section 16(1).",
+  "cy": "Yn y Ddeddf hon— mae i “Deddf 1988” (“the 1998 Act”) yr ystyr a roddir gan adran 1(1); mae i “Deddf 1992” (“the 1992 Act”) yr ystyr a roddir gan adran 16(1)."
+ },
+ {
+  "name": "tourism_sch2_para2",
+  "inst": "asc/2026/10",
+  "path": "schedule/2/paragraph/2",
+  "kind": "en_only",
+  "why": "Welsh omits “under paragraph 2A(b) of Schedule 1”",
+  "en": "In section 3 (meaning of “visitor accommodation provider”), in subsection (5)(b) after “time” insert “(and regardless of whether there is‍ a statement in the person’s entry in the register under paragraph 2A(b) of Schedule 1 that the person is not providing or offering to provide visitor accommodation)”.",
+  "cy": "Yn adran 3 (ystyr “darparwr llety ymwelwyr”), yn is-adran (5)(b) ar ôl “benodol” mewnosoder “(ac ni waeth a‍ oes datganiad yng nghofnod y person yn y gofrestr nad yw’r person yn darparu, neu’n cynnig darparu, llety ymwelwyr)”."
+ },
+ {
+  "name": "housing_s28_4_a",
+  "inst": "anaw/2014/7",
+  "path": "section/28/4/a",
+  "kind": "lex",
+  "why": "English “legal proceedings”; Welsh “achos troseddol” (criminal proceedings)",
+  "en": "any other power of the person designated under section 3 to bring legal proceedings;",
+  "cy": "unrhyw un neu ragor o bwerau eraill y person a ddynodir o dan adran 3(1) i ddwyn achos troseddol;"
+ }
+]
