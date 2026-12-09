@@ -1,0 +1,58 @@
+[
+ {
+  "check": "index-mis-aimed?",
+  "inst": "anaw/2014/7",
+  "path": "section/99",
+  "term": "accommodation available for occupation",
+  "target": "section/56",
+  "body": " Accommodation may only be regarded as available for a person's occupation if it is available for occupation by that person together with— any other person who normally resides with that person as a member of his or her family, or any other person who might reasonably be expected to reside with that"
+ },
+ {
+  "check": "index-mis-aimed?",
+  "inst": "anaw/2014/7",
+  "path": "section/99",
+  "term": "reasonable to continue to occupy accommodation",
+  "target": "section/57",
+  "body": " It is not reasonable for a person to continue to occupy accommodation if it is probable that it will lead to the person, or a member of the person's household, being subjected to abuse. In this section “member of a person's household” means— a person who normally resides with him or her as member o"
+ },
+ {
+  "check": "index-mis-aimed?",
+  "inst": "anaw/2016/3",
+  "path": "section/53",
+  "term": "cyllideb garbon“) has the meaning given by section 31(1); “carbon unit",
+  "target": "section/36/1",
+  "body": "In this Part, a “carbon unit” means a unit of a kind specified in regulations made by the Welsh Ministers and representing— a reduction in an amount of greenhouse gas emissions, the removal of an amount of greenhouse gas from the atmosphere, or an amount of greenhouse gas emissions allowed under a s"
+ },
+ {
+  "check": "index-mis-aimed?",
+  "inst": "anaw/2018/2",
+  "path": "section/99/1",
+  "term": "beginning of detention",
+  "target": "section/39",
+  "body": " For the purposes of this Act— “beginning of the detention” (“dechrau'r cyfnod o gadw person yn gaeth”) has the meaning given by section 562J of the Education Act 1996 (c. 56); “detained person” (“person sy'n cael ei gadw'n gaeth”) means a child or young person who is— subject to a detention order ("
+ },
+ {
+  "check": "index-mis-aimed?",
+  "inst": "anaw/2019/3",
+  "path": "section/78/1",
+  "term": "listed authority",
+  "target": "section/31",
+  "body": " The persons specified in Schedule 3 are listed authorities for the purposes of this Act. The Welsh Ministers may by regulations amend Schedule 3 by— adding a person, omitting a person, or changing the description of a person. Regulations under subsection (2) adding a person to Schedule 3 may provid"
+ },
+ {
+  "check": "index-mis-aimed?",
+  "inst": "asc/2023/1",
+  "path": "section/45/1",
+  "term": "the public services outsourcing and workforce code",
+  "target": "section/32/1",
+  "body": "For the purposes of maintaining or improving the quality of public services or other functions outsourced by contracting authorities, the Welsh Ministers must prepare and publish a code of practice (the “public services outsourcing and workforce code”) about employment and pensions matters related t"
+ },
+ {
+  "check": "index-mis-aimed?",
+  "inst": "asc/2026/10",
+  "path": "section/60/1",
+  "term": "fitness for visitor accommodation",
+  "target": "section/6",
+  "body": " For the purposes of this Act, premises at which regulated visitor accommodation is provided (or offered) are fit for visitor accommodation unless— the general fitness standard described in section 7 is not met and the risk of harm or loss of amenity caused by it not being met is such that the premi"
+ }
+]

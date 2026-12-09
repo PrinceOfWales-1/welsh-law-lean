@@ -1,0 +1,306 @@
+#0 anaw/2013/1 schedule/2/paragraph/7/3/b :: English has {}, Welsh has {'1': 1, '2': 1, '20': 4, '80': 4, '10': 4}
+  EN: a reference to the teaching of a class of pupils does not include a school assembly or other school activities usually conducted with large groups of pupils.
+  CY: nid yw cyfeiriad at addysgu dosbarth o ddisgyblion yn cynnwys gwasanaeth ysgol na gweithgareddau eraill mewn ysgol a gynhelir fel arfer gyda grwpiau mawr o ddisgyblion. 1 2 Mae o leiaf 20% ond dim mwy nag 80% o’r addysgu yn cael ei gynnal drwy gyfrwng y Saesneg Cynnydd neu leihad o fwy na 20% yn yr addysgu sy’n cael ei gynnal drwy gyfrwng y Gymraeg Mae o leiaf 20% ond dim mwy nag 80% o’r addysgu y
+#1 anaw/2013/1 section/94/9/b :: English has {}, Welsh has {'25': 1}
+  EN: does not include any day which is not a school day.
+  CY: nid yw’r cyfnod o 25 o ddiwrnodau yn cynnwys unrhyw ddiwrnod nad yw’n ddiwrnod ysgol.
+#2 anaw/2013/1 section/40/4 :: English has {}, Welsh has {'5': 1}
+  EN: An alteration which is a regulated alteration in relation to the type of school in question may be made to a maintained school only in accordance with this Part.
+  CY: Dim ond yn unol â’r Rhan hon y caniateir i newid gael ei wneud i ysgol a gynhelir sy’n newid rheoleiddiedig mewn perthynas â’r math o ysgol o dan sylw. (5) Ni chaniateir i unrhyw newid gael ei wneud i ysgol a gynhelir sy’n newid cymeriad crefyddol yr ysgol neu’n peri i ysgol gaffael neu golli ei chymeriad crefyddol.
+#3 anaw/2013/1 section/94/9/a :: English has {}, Welsh has {'25': 1}
+  EN: begins on the first day after the day on which the petition is received (subject to subsection (10)), and
+  CY: mae’r cyfnod o 25 o ddiwrnodau yn dechrau ar y diwrnod cyntaf ar ôl y diwrnod y ceir y ddeiseb (yn ddarostyngedig i is-adran (10)), a
+#4 anaw/2013/1 section/94/9 :: English has {'25': 1}, Welsh has {}
+  EN: For the purpose of subsection (8), the 25 day period—
+  CY: At ddibenion is-adran (8)—
+#5 anaw/2013/2 section/15/5/b :: English has {'14E': 1}, Welsh has {'14': 1}
+  EN: at the request of the FSA, for the purpose of assisting the FSA to evaluate the scheme as required by section 14Error: Reference source not found.
+  CY: ar gais yr ASB, er mwyn cynorthwyo’r ASB i werthuso’r cynllun fel sy’n ofynnol gan adran 14(d).
+#6 anaw/2013/4 section/24/1 :: English has {'1': 1, '1981': 1}, Welsh has {}
+  EN: This section applies where, under section 1 of the  New Towns Act 1981 (c. 64)  (designation of areas of land for new towns)—
+  CY: Mae’r adran hon yn gymwys—
+#7 anaw/2013/4 section/24/1/a :: English has {}, Welsh has {'1': 1, '1981': 1}
+  EN: the Welsh Ministers have made an order which designates any area of land as the site of a new town, and
+  CY: pan fo Gweinidogion Cymru wedi gwneud gorchymyn o dan adran 1 o  Ddeddf Trefi Newydd 1981 (p. 64)  (dynodi ardaloedd o dir ar gyfer trefi newydd) sy’n dynodi unrhyw ardal o dir yn safle i dref newydd, a
+#8 anaw/2013/6 schedule/2/paragraph/32/4 :: English has {'3': 1}, Welsh has {'1': 1}
+  EN: Unless the occupier has agreed otherwise, the owner may enter the pitch for a reason other than one specified in sub-paragraph (3) or (2) only if the owner has given the occupier at least 14 clear days’ written notice of the date, time and reason for the visit.
+  CY: Oni bai bod y meddiannydd wedi cytuno fel arall, caiff y perchennog fynd i’r llain am reswm heblaw’r un a bennir yn is-baragraff (1) neu (2) dim ond os yw’r perchennog wedi rhoi o leiaf 14 o ddiwrnodau clir o hysbysiad ysgrifenedig o ddyddiad ac amser yr ymweliad a’r rheswm drosto.
+#9 anaw/2013/7 section/4/6/a :: English has {'3': 1}, Welsh has {}
+  EN: before the end of the period of 3 years beginning with the day on which this section comes into force, or
+  CY: cyn diwedd y cyfnod o dair blynedd sy’n dechrau ar y dyddiad y daw’r adran hon i rym, neu
+#10 anaw/2013/7 section/3/5/a :: English has {'1': 1}, Welsh has {}
+  EN: before the end of the period of 1 year beginning with the day on which this section comes into force, or
+  CY: cyn diwedd y cyfnod o flwyddyn sy’n dechrau ar y dyddiad y daw’r adran hon i rym, neu
+#11 anaw/2013/7 section/4/9/c :: English has {'3': 1}, Welsh has {}
+  EN: must submit it to the Welsh Ministers for approval before the end of each period of 3 years beginning with the day on which it was last approved by them.
+  CY: rhaid i’r awdurdod lleol ei gyflwyno i Weinidogion Cymru i’w gymeradwyo cyn diwedd pob cyfnod o dair blynedd sy’n dechrau ar y dyddiad y’i cymeradwywyd ganddynt ddiwethaf.
+#12 anaw/2014/7 section/15/4/a :: English has {}, Welsh has {'5': 1}
+  EN: after the fifth anniversary of the date the landlord was registered, and
+  CY: cyn pen 5 mlynedd ar ôl y dyddiad y cofrestrwyd y landlord, a
+#13 anaw/2014/7 section/76/1 :: English has {'3': 1}, Welsh has {}
+  EN: The duty to an applicant under section 75(1) comes to an end in any of the circumstances described in subsections (2), (3), (6) or (7), if the applicant has been notified in accordance with section 84.
+  CY: Mae’r ddyletswydd i geisydd o dan adran 75(1) yn dod i ben o dan unrhyw un o’r amgylchiadau a ddisgrifir yn is-adrannau (2), , (6) neu (7), os yw’r ceisydd wedi ei hysbysu yn unol ag adran 84.
+#14 anaw/2014/7 section/28/4/a :: English has {}, Welsh has {'1': 1}
+  EN: any other power of the person designated under section 3 to bring legal proceedings;
+  CY: unrhyw un neu ragor o bwerau eraill y person a ddynodir o dan adran 3(1) i ddwyn achos troseddol;
+#15 anaw/2014/7 section/101/3/a :: English has {'1': 1}, Welsh has {}
+  EN: the period of 1 year beginning with the coming into force of this section, and
+  CY: y cyfnod hwnnw o flwyddyn sy’n dechrau pan ddaw’r adran hon i rym, a
+#16 anaw/2014/7 section/15/4/b :: English has {}, Welsh has {'5': 1}
+  EN: after every fifth anniversary of the date a further prescribed fee was charged.
+  CY: cyn pen pob cyfnod o 5 mlynedd ar ôl y dyddiad y codwyd ffi ragnodedig bellach.
+#17 anaw/2014/7 section/3/4 :: English has {}, Welsh has {'1': 1}
+  EN: Before making an order under subsection, the Welsh Ministers must consult any person whom they propose to designate (except themselves) and such other persons as the Welsh Ministers consider appropriate.
+  CY: Cyn gwneud gorchymyn o dan is-adran (1), rhaid i Weinidogion Cymru ymgynghori ag unrhyw berson y maent yn bwriadu ei ddynodi (ac eithrio hwy eu hunain) a’r cyfryw bersonau eraill ag y mae Gweinidogion Cymru yn eu hystyried yn briodol.
+#18 anaw/2015/2 section/1/2/a :: English has {'3': 1}, Welsh has {}
+  EN: explains what is meant by “sustainable development” and requires public bodies to carry out sustainable development (sections 2 and 3);
+  CY: yn egluro ystyr “datblygu cynaliadwy” ac yn ei gwneud yn ofynnol i gyrff cyhoeddus ymgymryd â datblygu cynaliadwy (adrannau 2 a );
+#19 anaw/2015/2 section/1/2/b :: English has {'3': 1}, Welsh has {}
+  EN: requires the bodies to set well-being objectives that are to contribute to the achievement of well-being goals and to take steps to meet those objectives (section 3)
+  CY: yn ei gwneud yn ofynnol i’r cyrff bennu amcanion llesiant sydd i gyfrannu at gyrraedd y nodau llesiant a chymryd camau i gyflawni’r amcanion hynny (adran );
+#20 anaw/2015/2 section/8/2/a :: English has {'1': 1}, Welsh has {}
+  EN: beginning with the day specified for that purpose in the statement published under section 7(1), and
+  CY: sy’n dechrau gyda’r diwrnod a bennir at y diben hwnnw yn y datganiad a gyhoeddir o dan adran 7, a
+#21 anaw/2015/2 section/1/2/c :: English has {'3': 1}, Welsh has {}
+  EN: requires the bodies to do those things in accordance with the sustainable development principle (section 3);
+  CY: yn ei gwneud yn ofynnol i’r cyrff wneud y pethau hynny yn unol â’r egwyddor datblygu cynaliadwy (adran );
+#22 anaw/2016/1 section/122/3 :: English has {'1': 1, '2': 1}, Welsh has {}
+  EN: This section is a fundamental provision which is incorporated as a term of all periodic standard contracts; section 20 provides that subsections (1)(b) and (2) of this section—
+  CY: Mae’r adran hon yn ddarpariaeth sylfaenol sydd wedi ei hymgorffori fel un o delerau pob contract safonol cyfnodol; mae adran 20 yn darparu—
+#23 anaw/2016/1 section/103/3 :: English has {'1': 1, '2': 1}, Welsh has {}
+  EN: This section is a fundamental provision which is incorporated as a term of all secure contracts; section 20 provides that subsections (1)(b) and (2) of this section—
+  CY: Mae’r adran hon yn ddarpariaeth sylfaenol sydd wedi ei hymgorffori fel un o delerau pob contract diogel; mae adran 20 yn darparu—
+#24 anaw/2016/1 section/252 :: English has {}, Welsh has {'1985': 1}
+  EN: In this Act— “common parts” (“rhannau cyffredin”), in relation to a dwelling subject to an occupation contract, means— any part of a building comprising that dwelling, and any other premises (including any other dwelling), which the contract-holder is entitled under the terms of the contract to use in common with others; “contract of employment” (“contract cyflogaeth”) means a contract of service 
+  CY: Yn y Ddeddf hon— ystyr “contract cyflogaeth” (“contract of employment”) yw contract gwasanaeth neu brentisiaeth, boed yn ddatganedig neu’n oblygedig, ac (os yw’n ddatganedig) boed ar lafar neu mewn ysgrifen; ystyr “contract cyfnod penodol” (“fixed term contract”) yw contract meddiannaeth nad yw’n gontract cyfnodol; ystyr “cyfnod rhentu” (“rental period”) yw cyfnod y mae rhent yn daladwy ar ei gyfe
+#25 anaw/2016/1 section/134/3/a :: English has {}, Welsh has {'1': 1, '2': 1}
+  EN: must be incorporated, and
+  CY: bod rhaid ymgorffori is-adrannau (1)(b) a (2) o’r adran hon, a
+#26 anaw/2016/1 section/134/3/b :: English has {}, Welsh has {'1': 1, '2': 1}
+  EN: must not be incorporated with modifications.
+  CY: na chaniateir ymgorffori is-adrannau (1)(b) a (2) o’r adran hon ynghyd ag addasiadau iddynt.
+#27 anaw/2016/1 section/122/3/b :: English has {}, Welsh has {'1': 1, '2': 1}
+  EN: must not be incorporated with modifications.
+  CY: na chaniateir ymgorffori is-adrannau (1)(b) a (2) o’r adran hon ynghyd ag addasiadau iddynt.
+#28 anaw/2016/1 section/103/3/b :: English has {}, Welsh has {'1': 1, '2': 1}
+  EN: must not be incorporated with modifications.
+  CY: na chaniateir ymgorffori is-adrannau (1)(b) a (2) o’r adran hon ynghyd ag addasiadau iddynt.
+#29 anaw/2016/1 schedule/1/part/1 :: English has {'158': 1}, Welsh has {}
+  EN: FUNDAMENTAL PROVISION NATURE OF PROVISION NOTES Section 31 Landlord (“L”) must provide contract-holder (“C-H”) with written statement of occupation contract Sections 39 and 40 L must provide C-H with L’s name and address and other information Section 41 Notices and documents must be in writing Sections 43 and 45 Payment of deposits etc. and requirement that L uses authorised deposit scheme Section
+  CY: DARPARIAETH SYLFAENOL NATUR Y DDARPARIAETH NODIADAU Adran 31 Rhaid i landlord (“L”) roi datganiad ysgrifenedig o gontract meddiannaeth i ddeiliad contract (“D-C”) Adrannau 39 a 40 Rhaid i L roi enw a chyfeiriad L i D-C ynghyd â gwybodaeth arall Adran 41 Rhaid i hysbysiadau a dogfennau fod mewn ysgrifen Adrannau 43 a 45 Talu blaendaliadau etc. a’r gofyniad bod L yn defnyddio cynllun blaendal awdurd
+#30 anaw/2016/1 section/134/3 :: English has {'1': 1, '2': 1}, Welsh has {}
+  EN: This section is a fundamental provision which is incorporated as a term of all fixed term standard contracts; section 20 provides that subsections (1)(b) and (2) of this section—
+  CY: Mae’r adran hon yn ddarpariaeth sylfaenol sydd wedi ei hymgorffori fel un o delerau pob contract safonol cyfnod penodol; mae adran 20 yn darparu—
+#31 anaw/2016/1 section/94/2/a :: English has {}, Welsh has {'2': 1, '1': 1}
+  EN: by reference to any regulations made by the Welsh Ministers under section 2 of the  Housing Act 2004 (c. 34)  (meaning of “category 1 hazard” and “category 2 hazard”);
+  CY: drwy gyfeirio at unrhyw reoliadau a wneir gan Weinidogion Cymru o dan adran 2 o  Ddeddf Tai 2004 (p. 34)  (ystyr perygl categori 1 (“category 1 hazard”) a pherygl categori 2 (“category 2 hazard”));
+#32 anaw/2016/1 section/122/3/a :: English has {}, Welsh has {'1': 1, '2': 1}
+  EN: must be incorporated, and
+  CY: bod rhaid ymgorffori is-adrannau (1)(b) a (2) o’r adran hon, a
+#33 anaw/2016/1 section/103/3/a :: English has {}, Welsh has {'1': 1, '2': 1}
+  EN: must be incorporated, and
+  CY: bod rhaid ymgorffori is-adrannau (1)(b) a (2) o’r adran hon, a
+#34 anaw/2016/2 schedule/3/paragraph/36/a :: English has {'1': 1, '2016': 1}, Welsh has {}
+  EN: in the definition of “care home”, for the words from “has” to the end substitute “means premises at which a care home service, within the meaning of Part 1 of the Regulation and Inspection of Social Care (Wales) Act 2016, is provided wholly or mainly to adults;”
+  CY: yn lle’r diffiniad o “cartref gofal” rhodder y diffiniad a ganlyn—
+#35 anaw/2016/3 section/6/9 :: English has {'1975': 1}, Welsh has {}
+  EN: In this section— “Minister of the Crown” (“Gweinidog y Goron”) has the same meaning as in the  Ministers of the Crown Act 1975 (c. 26) ; “public authority” (“awdurdod cyhoeddus”) means— the Welsh Ministers; the First Minister for Wales; the Counsel General to the Welsh Government; a Minister of the Crown; a public body (including a government department, a local authority, a local planning authori
+  CY: Yn yr adran hon— ystyr “awdurdod cyhoeddus”(“public authority”) yw— Gweinidogion Cymru; Prif Weinidog Cymru; Cwnsler Cyffredinol Llywodraeth Cymru; unrhyw un neu ragor o Weinidogion y Goron; corff cyhoeddus (gan gynnwys un neu ragor o adrannau’r llywodraeth, awdurdod lleol, awdurdod cynllunio lleol a phanel cynllunio strategol); person sy’n dal swydd— o dan y Goron, a grëwyd neu sy’n parhau mewn b
+#36 anaw/2016/3 section/49/1 :: English has {}, Welsh has {'3': 1}
+  EN: Before laying draft regulations before the National Assembly for Wales in accordance with section 48, the Welsh Ministers must—
+  CY: Cyn gosod rheoliadau drafft gerbron Cynulliad Cenedlaethol Cymru yn unol ag adran 48(3), rhaid i Weinidogion Cymru—
+#37 anaw/2016/6 section/38/3/a :: English has {}, Welsh has {'6': 1}
+  EN: the sixth anniversary of the day on which the tax return is made or, if the tax return is amended, of the day on which notice of the amendment is given under section 41, or
+  CY: 6 mlynedd i’r diwrnod y dychwelwyd y ffurflen dreth neu, os diwygir y ffurflen dreth, i’r diwrnod y rhoddir hysbysiad diwygio o dan adran 41, neu
+#38 anaw/2017/1 schedule/10/paragraph/8/b :: English has {'2000': 1}, Welsh has {}
+  EN: a person with permission under Part 4A of the  Financial Services and Markets Act 2000 (c. 8)  to carry on the regulated activity specified in Article 63F(1) of the  Financial Services and Markets Act 2000 (Regulated Activities) Order 2001 (S.I. 2001/544)  (entering into regulated home purchase plans as home purchase providers).
+  CY: person sydd â chaniatâd o dan Ran 4A o  Ddeddf Gwasanaethau a Marchnadoedd Ariannol 2000 (p. 8)  i gyflawni’r gweithgaredd a reoleiddir a bennir yn erthygl 63F(1) o  Orchymyn Deddf Gwasanaethau a Marchnadoedd Ariannol (Gweithgareddau a Reoleiddir) 2001 (O.S. 2001/544)  (ymrwymo i gynlluniau prynu cartrefi a reoleiddir fel darparwyr prynu cartrefi).
+#39 anaw/2017/1 schedule/23/paragraph/71 :: English has {'192': 1, '2': 1}, Welsh has {}
+  EN: In section 193 (index of defined expressions), in Table 1, at the appropriate places insert the defined expressions in the following table. Arrangement (in relation to the general antiavoidance rule) (“trefniant”) section 81B(3)A Artificial (in relation to the general antiavoidance rule) (“artiffisial”) section 81C Buyer (“prynwr”) section 192(2) Final counteraction notice (“hysbysiad gwrthweithio
+  CY: Yn adran 193 (mynegai o ymadroddion a ddiffinnir), yn Nhabl 1, yn y mannau priodol mewnosoder yr ymadroddion a ddiffinnir yn y tabl a ganlyn. Artiffisial (mewn perthynas â’r rheol gwrthweithio osgoi trethi cyffredinol) (“artificial”) adran 81C Deddfau Trethi Cymru (“Welsh Tax Acts”) adran 192(2) DTLlG (“TCEA”) adran 192(2) DTTT (“LTTA”) adran 192(2) Hysbysiad gwrthweithio arfaethedig (“proposed co
+#40 anaw/2017/1 schedule/23/paragraph/12/a :: English has {}, Welsh has {'12': 1}
+  EN: in subsection (1), for the words from “period” to the end substitute “enquiry period (but see subsection (1B)).”;
+  CY: yn is-adran (1), yn lle’r geiriau o “o 12 mis” i’r diwedd rhodder “ymholiad (ond gweler is-adran (1B)).”;
+#41 anaw/2017/1 schedule/18/paragraph/7/8 :: English has {'2P': 1}, Welsh has {'2C': 1}
+  EN: If P2 was lower, C’s portion of the relief is equal to— p2P2×R Figure 15 where— p2 is the proportion of chargeable consideration for the transaction that was given by C; P2 has the same meaning as in paragraph 6(4); R is the amount of the relief.
+  CY: Os C2 oedd isaf, mae rhan E o’r rhyddhad yn gyfwerth â— c2C2×Rh Ffigwr 15 pan fo— c2 y gyfran o’r gydnabyddiaeth drethadwy ar gyfer y trafodiad a roddwyd gan E; C2 â’r un ystyr ag ym mharagraff 6(4); Rh yn swm y rhyddhad.
+#42 anaw/2017/1 schedule/18/paragraph/7/7 :: English has {'1P': 1}, Welsh has {'1C': 1}
+  EN: If P1 was lower, C’s portion of the relief is equal to— p1P1×R Figure 14 where— p1 is the proportion of the subject-matter of the transaction that was acquired by C under the transaction; P1 has the same meaning as in paragraph 6(4); R is the amount of the relief.
+  CY: Os C1 oedd isaf, mae rhan E o’r rhyddhad yn gyfwerth â— c1C1×Rh Ffigwr 14 pan fo— c1 y gyfran o destun y trafodiad a gaffaelwyd gan E o dan y trafodiad; C1 â’r un ystyr ag ym mharagraff 6(4); Rh yn swm y rhyddhad.
+#43 anaw/2017/3 schedule/4/paragraph/7/d :: English has {'103': 1, '103A': 1, '103B': 1}, Welsh has {}
+  EN: in subsection (4), for the words from “103” to the end of paragraph (a) (but not including the “and” after that paragraph) substitute “103, 103A or 103B only if— ;
+  CY: yn is-adran (4), yn lle’r geiriau o “103” i ddiwedd paragraff (a) (ond heb gynnwys y gair “a” ar ôl y paragraff hwnnw) rhodder ;
+#44 anaw/2017/4 section/2/4 :: English has {}, Welsh has {'2006': 1, '1973': 1}
+  EN: In this section— “devolved Welsh authority” (“awdurdod datganoledig Cymreig”) has the same meaning as in section 157A of the  Government of Wales Act 2006 (c.32) ; “employment business” (“busnes cyflogaeth”) has the same meaning as in section 13(3) of the  Employment Agencies Act 1973 (c. 35) .
+  CY: Yn yr adran hon— mae i “awdurdod datganoledig Cymreig” yr un ystyr â “devolved Welsh authority” yn adran 157A o Ddeddf Llywodraeth Cymru 2006 ( Government of Wales Act 2006 (c.32) ); mae i “busnes cyflogaeth” yr un ystyr ag “employment business” yn adran 13(3) o Ddeddf Asiantaethau Cyflogaeth 1973 ( Employment Agencies Act 1973 (c. 35) ).
+#45 anaw/2017/4 section/2/3 :: English has {}, Welsh has {'1992': 1}
+  EN: For the purposes of this section a strike or other industrial action is unofficial if it would be regarded as unofficial for the purposes of section 237 of the  Trade Union and Labour Relations (Consolidation) Act 1992 (c.52) .
+  CY: At ddiben yr adran hon mae streic neu weithredu diwydiannol arall yn answyddogol pe bai’n cael ei ystyried yn “unofficial” at ddiben adran 237 o Ddeddf yr Undebau Llafur a Chysylltiadau Llafur (Cydgrynhoi) 1992 ( Trade Union and Labour Relations (Consolidation) Act 1992 (c.52) ).
+#46 anaw/2017/4 section/1/1 :: English has {}, Welsh has {'1992': 1}
+  EN: The  Trade Union and Labour Relations (Consolidation) Act 1992 (c.52)  (as amended by the  Trade Union Act 2016 (c.15) ) is amended as follows.
+  CY: Mae Deddf yr Undebau Llafur a Chysylltiadau Llafur (Cydgrynhoi) 1992 ( Trade Union and Labour Relations (Consolidation) Act 1992 (c.52) ) (fel y’i diwygir gan  Ddeddf yr Undebau Llafur 2016 (Trade Union Act 2016 (c.15) )) wedi ei diwygio fel a ganlyn.
+#47 anaw/2018/1 section/8/8/b/iii :: English has {}, Welsh has {'2008': 1}
+  EN: a private registered provider of social housing that lets a dwelling in Wales (see section 80(3) of the  Housing and Regeneration Act 2008 (c. 17) );
+  CY: darparwr preifat cofrestredig tai cymdeithasol sy’n gosod annedd yn Nghymru (gweler adran 80(3) o  Ddeddf Tai ac Adfywio 2008 (Housing and Regeneration Act 2008 (c. 17)) ;
+#48 anaw/2018/2 section/12/2/c :: English has {'36': 1}, Welsh has {'39': 1}
+  EN: the governing body requests a local authority in England to secure an assessment under section 36(1) of the  Children and Families Act 2014 (c. 6)  and, by virtue of the request or otherwise, the authority is responsible for the child or young person (within the meaning given by section 24(1) of that Act);
+  CY: bod y corff llywodraethu yn gofyn i awdurdod lleol yn Lloegr sicrhau asesiad o dan adran 39(1) o  Ddeddf Plant a Theuluoedd 2014 (p. 6)  a bod yr awdurdod, yn rhinwedd y cais neu fel arall, yn gyfrifol am y plentyn neu’r person ifanc (o fewn yr ystyr a roddir gan adran 24(1) o’r Ddeddf honno);
+#49 anaw/2018/5 section/27/2 :: English has {'2013': 1, '2033': 1}, Welsh has {}
+  EN: For the purposes of subsection (1)— “denatured alcohol” (“alcohol sydd wedi ei annatureiddio”) has the same meaning as in section 5 of the  Finance Act 1995 (c. 4) ; “dutiable alcoholic liquor” (“diod alcoholaidd dolladwy”) has the same meaning as in the  Alcoholic Liquor Duties Act 1979 (c. 4) ; “liqueur confectionery” (“melysion gwirod”) means confectionery which— contains alcohol in a proportio
+  CY: At ddibenion is-adran (1)— mae i “alcohol sydd wedi ei annatureiddio” yr ystyr a roddir i “denatured alcohol” yn adran 5 o  Ddeddf Cyllid 1995 (Finance Act 1995 (c. 4) ); mae i “cynnyrch meddyginiaethol” yr ystyr a roddir i “medicinal product” yn adran 130 o  Ddeddf Meddyginiaethau 1968 (Medicines Act 1968 (c. 67) ); mae i “cynnyrch meddyginiaethol milfeddygol” yr ystyr a roddir i “veterinary medi
+#50 anaw/2018/5 schedule/1/paragraph/7/4 :: English has {}, Welsh has {'1971': 1}
+  EN: In this paragraph, “working day” means any day which is not Saturday, Sunday, Christmas Day, Good Friday or a day which is a bank holiday in England and Wales under the  Banking and Financial Dealings Act 1971 (c. 80) .
+  CY: Yn y paragraff hwn, ystyr “diwrnod gwaith” yw unrhyw ddiwrnod nad yw’n ddydd Sadwrn, dydd Sul, Dydd Nadolig, Dydd Gwener y Groglith nac yn ddiwrnod sy’n ŵyl banc yng Nghymru a Lloegr o dan  Ddeddf Bancio a Thrafodion Ariannol 1971 (Banking and Financial Dealings Act 1971 (c. 80)) .
+#51 anaw/2018/5 section/19/5 :: English has {}, Welsh has {'1897': 1}
+  EN: Nothing in this section affects any other power of the court to make an order in respect of the retained property, including any power to make an order under section 1 of the  Police (Property) Act 1897 (c. 30)  (power to make order with respect to property in possession of police).
+  CY: Nid oes dim byd yn yr adran hon sy’n effeithio ar unrhyw bŵer arall sydd gan y llys i wneud gorchymyn mewn cysylltiad â’r eiddo a gedwir, gan gynnwys unrhyw bŵer i wneud gorchymyn o dan adran 1 o  Ddeddf yr Heddlu (Eiddo) 1897 (Police (Property) Act 1897 (c.30))  (pŵer i wneud gorchymyn mewn cysylltiad ag eiddo sydd ym meddiant yr heddlu).
+#52 anaw/2020/1 schedule/1/paragraph/3/6 :: English has {'12': 1}, Welsh has {'11': 1}
+  EN: Sub-paragraphs (8) to (12) apply to every provision containing the words to be substituted by those sub-paragraphs after the amendments in Part 2 and sub-paragraphs (2) to (5) have been made, subject to sub-paragraph (7).
+  CY: Mae is-baragraffau (8) i (11) yn gymwys i bob darpariaeth sy’n cynnwys y geiriau sydd i’w hamnewid gan yr is-baragraffau hynny ar ôl i’r diwygiadau yn Rhan 2 ac is- baragraffau (2) i (5) gael eu gwneud, yn ddarostyngedig i is-baragraff (7).
+#53 anaw/2020/1 schedule/1/paragraph/3/9 :: English has {'8': 1}, Welsh has {}
+  EN: For “Assembly Member”, in each place where it appears after the amendment in subparagraph (8) has been made, substitute “Member of the Senedd”.
+  CY: Yn lle “Aelodau Cynulliad”, ym mhob lle y mae’n ymddangos, rhodder “Aelodau o’r Senedd”.
+#54 anaw/2020/1 schedule/1/paragraph/3/10 :: English has {}, Welsh has {'8': 1, '2': 1}
+  EN: For “Assembly Members”, in each place where it appears, substitute “Members of the Senedd”.
+  CY: Yn adran 8(2)(a)(iv), yn lle “Aelodau’r Cynulliad” rhodder “Aelodau o’r Senedd”.
+#55 anaw/2020/1 schedule/1/paragraph/4/11 :: English has {'9': 1, '10': 1}, Welsh has {}
+  EN: For “an Assembly”, in each place where it appears after the amendments in sub- paragraphs (9) and (10) have been made, substitute “a Senedd”.
+  CY: Yn lle “aelodau o’r Cynulliad”, ym mhob lle y mae’n ymddangos, rhodder “Aelodau o’r Senedd”.
+#56 anaw/2020/1 schedule/1/paragraph/5/8 :: English has {}, Welsh has {'37': 1, '2': 1}
+  EN: For “Assembly Act”, in each place where it appears after the amendments in sub-paragraphs (3) and (7) have been made, substitute “Act of Senedd Cymru”.
+  CY: Yn lle “Deddf Cynulliad” a “Ddeddf Cynulliad”, ym mhob lle y maent yn ymddangos ar ôl i’r diwygiadau yn is-baragraffau (3) a (7) gael eu gwneud, rhodder “Deddf gan Senedd Cymru” neu “Ddeddf gan Senedd Cymru” yn ôl y digwydd, ac yn adran 37(2)(a), yn lle “Deddf dros dro gan y Cynulliad” rhodder “Deddf dros dro gan Senedd Cymru”.
+#57 anaw/2020/1 schedule/1/paragraph/3/7 :: English has {'12': 1}, Welsh has {'11': 1}
+  EN: Sub-paragraphs (8) to (12) do not apply to—
+  CY: Nid yw is-baragraffau (8) i (11) yn gymwys i—
+#58 asc/2021/2 section/12/2 :: English has {}, Welsh has {'00201': 1, '1983': 1, '0002': 1}
+  EN: Subsection (3) applies to a statutory instrument containing rules under section 36A of the  Representation of the People Act 1983 (c. 2)  (power to make rules in relation to the conduct of elections of councillors for local government areas in Wales) that apply only to an election to fill a casual vacancy in the office of councillor in a county council, county borough council or community council 
+  CY: Mae is-adran (3) yn gymwys i offeryn statudol sy’n cynnwys rheolau o dan adran 36A o Citation id="c00201" Class="UnitedKingdomPublicGeneralAct" Year="1983" Number="0002">Ddeddf Cynrychiolaeth y Bobl 1983 (p. 2) (pŵer i wneud rheolau mewn perthynas â chynnal etholiadau cynghorwyr ar gyfer ardaloedd llywodraeth leol yng Nghymru) nad ydynt ond yn gymwys i etholiad i lenwi swydd cynghorydd sy’n digwyd
+#59 asc/2022/1 section/97/6 :: English has {}, Welsh has {'1': 1}
+  EN: The Commission may not provide its financial resources under subsection (1)(a) or (b), or make arrangements for a local authority to provide such resources under subsection (2)(b), to the governing body of a maintained school in Wales for the purpose of, or for a purpose connected with, the provision by the school of education suitable to the requirements of persons over compulsory school age (for
+  CY: Ni chaiff y Comisiwn ddarparu ei adnoddau ariannol o dan is-adran (1)(a) neu (1)(b), neu wneud trefniadau i awdurdod lleol ddarparu adnoddau o’r fath o dan is-adran (2)(b), i gorff llywodraethu ysgol a gynhelir yng Nghymru at ddiben darparu addysg gan yr ysgol sy’n addas i ofynion personau dros yr oedran ysgol gorfodol, neu at ddiben sy’n gysylltiedig â hynny (am ddarpariaeth o ran cyllido’r chwec
+#60 asc/2022/1 section/143/4/c :: English has {'3': 1}, Welsh has {'4': 1}
+  EN: from Part 3, sections 88(3), 94(3) and (7)(b), 98(2), 99(6), 104(5) and 105(4);
+  CY: o Ran 3, adrannau 88(3), 94(4) a (7)(b), 98(2), 99(6), 104(5) a 105(4);
+#61 asc/2022/1 section/144/1 :: English has {'2': 1, '5': 1}, Welsh has {}
+  EN: In this Act— “additional learning needs” (“anghenion dysgu ychwanegol”) has the meaning given by section 2 of the  Additional Learning Needs and Education Tribunal (Wales) Act 2018 (anaw 2) ; “additional learning provision” (“darpariaeth ddysgu ychwanegol”) has the meaning given by section 3 of the  Additional Learning Needs and Education Tribunal (Wales) Act 2018 (anaw 2) ; “the Commission” (“y C
+  CY: Yn y Ddeddf hon— ystyr “adnoddau ariannol” (“financial resources”) yw adnoddau ariannol o unrhyw fath gan gynnwys grantiau, benthyciadau a thaliadau eraill; ystyr “addysg drydyddol” (“tertiary education”) yw addysg uwch, addysg bellach neu hyfforddiant; ystyr “addysg drydyddol Gymreig” (“Welsh tertiary education”) yw addysg drydyddol— a ddarperir gan, neu ar ran, darparwr addysg drydyddol yng Nghy
+#62 asc/2022/2 section/7/2 :: English has {'1': 1}, Welsh has {}
+  EN: The Welsh Ministers may, by regulations, provide that the power under section 1—
+  CY: Caiff Gweinidogion Cymru, drwy reoliadau, ddarparu—
+#63 asc/2022/2 section/7/2/a :: English has {}, Welsh has {'1': 1}
+  EN: is not to expire at the end of the period mentioned in subsection (1), but
+  CY: nad yw’r pŵer o dan adran 1 i ddod i ben ar ddiwedd y cyfnod a grybwyllir yn is-adran (1), ond
+#64 asc/2022/2 section/7/2/b :: English has {}, Welsh has {'1': 1}
+  EN: is to continue in force for a further period,‍ ending no later than 30 April 2031, specified in the regulations.
+  CY: bod y pŵer o dan adran 1 i barhau mewn grym am gyfnod pellach,‍ sy’n dod i ben heb fod yn hwyrach na 30 Ebrill 2031, a bennir yn y rheoliadau.
+#65 asc/2023/3 section/76/5/b/i :: English has {}, Welsh has {'1': 1}
+  EN: forms part of the land and has done so since before l July 1948, and
+  CY: sy’n ffurfio rhan o’r tir ac wedi gwneud hynny ers cyn 1 Gorffennaf 1948, a
+#66 asc/2024/3 section/13/2 :: English has {}, Welsh has {'1991': 1}
+  EN: In this section— “river basin” (“basn afon”) means an area of land drained by a river and its tributaries; “water undertaker” (“ymgymerwr dŵr”) means a company appointed as a water undertaker under section 6 of the Water Industry Act  1991 (c. 56)  (appointment of relevant undertakers); “water undertaker’s area” (“ardal ymgymerwr dŵr”) means the area for which a water undertaker is appointed under
+  CY: Yn yr adran hon— ystyr “ardal ymgymerwr dŵr” (“water undertaker’s area”) yw’r ardal y penodwyd ymgymerwr dŵr ar ei chyfer o dan Ddeddf y Diwydiant Dŵr 1991; ystyr “basn afon” (“river basin”) yw ardal o dir a ddraenir gan afon a’i his-afonydd; ystyr “ymgymerwr dŵr” (“water undertaker”) yw cwmni sydd wedi ei benodi’n ymgymerwr dŵr o dan adran 6 o Ddeddf y Diwydiant Dŵr 1991 (penodi ymgymerwyr perthn
+#67 asc/2024/3 section/34/8/a :: English has {'34': 1}, Welsh has {}
+  EN: give a further notice under subsection 34(2) to the same persons,
+  CY: rhoi hysbysiad pellach o dan is-adran (2) i’r un personau,
+#68 asc/2024/3 section/143/1 :: English has {'3': 1}, Welsh has {}
+  EN: In this Act— “airport” (“maes awyr”) has the meaning given by section 82(1) of the Airports Act  1986 (c. 31) ; “alteration” (“addasu”), in relation to an airport, must be read in accordance with section 11(4); “alteration” (“addasu”), in relation to a highway, includes stopping up the highway or diverting, improving, raising or lowering it; “building” (“adeilad”) has the meaning given by section 
+  CY: Yn y Ddeddf hon— mae i “adeilad” yr ystyr a roddir i “building” gan adran 336(1) o DCGTh 1990; mae i “adeiladu”, mewn perthynas â hynny o orsaf gynhyrchu sy’n weithfeydd ynni adnewyddadwy, neu sydd i fod yn weithfeydd ynni adnewyddadwy, yr un ystyr ag a roddir i “construction” ym Mhennod 2 o Ran 2 o  Ddeddf Ynni 2004 (p. 20)  (gweler adran 104 o’r Ddeddf honno) (a rhaid darllen ymadroddion perthyn
+#69 asc/2024/4 schedule/1/paragraph/5/2 :: English has {}, Welsh has {'39': 1}
+  EN: In section 43(1) (variation and revocation of orders), after “revoked” insert “by the Welsh Ministers, the Commission or, as the case may be, the principal council”.
+  CY: Yn adran 43(1) (amrywio a dirymu gorchmynion), ar ôl “neu 39” mewnosoder “gan Weinidogion Cymru, y Comisiwn na, yn ôl y digwydd, y prif gyngor”.
+#70 asc/2024/4 schedule/1/paragraph/17 :: English has {}, Welsh has {'2021': 1}
+  EN: In article 2 of the County Borough of Neath Port Talbot (Electoral Arrangements) Order (interpretation), for “Local Government (Democracy) (Wales) Act 2013” substitute “Democracy and Boundary Commission Cymru etc. Act 2013”.
+  CY: Yn erthygl 2 o Orchymyn Bwrdeistref Sirol Castell-nedd Port Talbot (Trefniadau Etholiadol) 2021 (dehongli), yn lle “Ddeddf Llywodraeth Leol (Democratiaeth) (Cymru) 2013” rhodder “Ddeddf Comisiwn Democratiaeth a Ffiniau Cymru etc. 2013”.
+#71 asc/2024/5 schedule/1/paragraph/15/5/e/i :: English has {}, Welsh has {'8': 1, '2011': 1, '5A': 1, '2013': 1}
+  EN: for “Part 8 of the 2011 Measure” in both places where it occurs, substitute “Part 5A of the 2013 Act”;
+  CY: yn lle “Rhan 8 o Fesur 2011” rhodder “Rhan 5A o Ddeddf 2013” ac yn lle “Ran 8 o Fesur 2011” rhodder “Ran 5A o Ddeddf 2013”;
+#72 asc/2024/6 section/21 :: English has {'1988': 1}, Welsh has {'1998': 1}
+  EN: In this Act— “the 1988 Act” (“Deddf 1988”) has the meaning given by section 1(1); “the 1992 Act” (“Deddf 1992”) has the meaning given by section 16(1).
+  CY: Yn y Ddeddf hon— mae i “Deddf 1988” (“the 1998 Act”) yr ystyr a roddir gan adran 1(1); mae i “Deddf 1992” (“the 1992 Act”) yr ystyr a roddir gan adran 16(1).
+#73 asc/2025/5 section/54/3 :: English has {}, Welsh has {'1': 1}
+  EN: In the Local Authorities (Executive Arrangements) (Functions and Responsibilities) (Wales) Regulations 2007 ( S.I. 2007/399 ), in Schedule 1 (functions not to be the responsibility of an executive), in the table in Part I (miscellaneous functions), after paragraph 19 insert— .
+  CY: Yn Rheoliadau Awdurdodau Lleol (Trefniadau Gweithrediaeth) (Swyddogaethau a Chyfrifoldebau) (Cymru) 2007 ( O.S. 2007/399 ), yn Atodlen 1 (swyddogaethau nad ydynt i fod yn gyfrifoldeb i weithrediaeth), yn y tabl yn Rhan 1 (swyddogaethau amrywiol), ar ôl paragraff 19 mewnosoder— .
+#74 asc/2026/10 section/25/1/a :: English has {'1': 1}, Welsh has {}
+  EN: the period of 1 year beginning with the date on which it is granted, or
+  CY: y cyfnod o flwyddyn sy’n dechrau â’r dyddiad y’i rhoddir, neu
+#75 asc/2026/10 schedule/2/paragraph/2 :: English has {'2A': 1, '1': 1}, Welsh has {}
+  EN: In section 3 (meaning of “visitor accommodation provider”), in subsection (5)(b) after “time” insert “(and regardless of whether there is‍ a statement in the person’s entry in the register under paragraph 2A(b) of Schedule 1 that the person is not providing or offering to provide visitor accommodation)”.
+  CY: Yn adran 3 (ystyr “darparwr llety ymwelwyr”), yn is-adran (5)(b) ar ôl “benodol” mewnosoder “(ac ni waeth a‍ oes datganiad yng nghofnod y person yn y gofrestr nad yw’r person yn darparu, neu’n cynnig darparu, llety ymwelwyr)”.
+#76 asc/2026/2 section/45 :: English has {}, Welsh has {'44': 1, '1': 1}
+  EN: The Table below lists provisions in this Act that define or otherwise explain terms used in this Act (other than a term used only in a section where that term is defined or explained)— Term Relevant provision 1981 Act (“Deddf 1981”) Section 44(1) 1985 Act (“Deddf 1985”) Section 44(1) Active travel route (“llwybr teithio llesol”) Section 27(7) Cross-border service (“gwasanaeth trawsffiniol”) Sectio
+  CY: Mae’r Tabl isod yn rhestru darpariaethau yn y Ddeddf hon sy’n diffinio neu’n egluro fel arall dermau a ddefnyddir yn y Ddeddf hon (heblaw term nas defnyddir ond mewn adran lle y mae’r term hwnnw wedi ei ddiffinio neu ei egluro)— Term Darpariaeth berthnasol A bennir (“ specified”) Adran 44(1) Addasu (“ modify”) Adran 44(1) Awdurdod lleol (“local authority”) Adran 44(1) Comisiynydd traffig (“traffic
+#77 asc/2026/2 section/37/2/a :: English has {'2004': 1}, Welsh has {'2024': 1}
+  EN: must also make provision for that relevant transfer to be treated as being a relevant transfer within the meaning of TUPE for the purposes of sections 257 and 258 of the Pensions Act 2004, and any regulations made under section 258 of that Act;
+  CY: rhaid iddynt hefyd wneud darpariaeth i’r trosglwyddiad perthnasol hwnnw gael ei drin fel pe bai’n drosglwyddiad perthnasol, o fewn yr ystyr a roddir i “relevant transfer” yn Rheoliadau TUPE, at ddibenion adrannau 257 a 258 o Ddeddf Pensiynau 2024, ac unrhyw reoliadau a wneir o dan adran 258 o’r Ddeddf honno;
+#78 asc/2026/4 section/35/3 :: English has {'22': 1, '1': 1}, Welsh has {}
+  EN: In section 25(4) of the Environment Act, after “section 22(1)” insert “, or to revoke a target that has been set in regulations under section 6B and that has been met,”.
+  CY: Yn adran 25(4) o Ddeddf yr Amgylchedd, ar ôl “a hynny’n unig,” mewnosoder “neu o ddirymu targed sydd wedi ei osod mewn rheoliadau o dan adran 6B ac sydd wedi ei gyrraedd, a hynny’n unig,”.
+#79 asc/2026/5 section/60/3/a :: English has {'1': 1}, Welsh has {}
+  EN: specifies the repairs that the accountable person considers that the person referred to in subsection (1)—
+  CY: yn pennu’r atgyweiriadau y mae’r person atebol yn ystyried—
+#80 asc/2026/5 section/117/6/c :: English has {'20': 1, '2026': 1}, Welsh has {'14': 1, '2022': 1}
+  EN: “the relevant time” means the beginning of 20 February 2026;
+  CY: ystyr “yr adeg berthnasol” yw dechrau 14 Chwefror 2022;
+#81 asc/2026/5 section/60/3/a/i :: English has {}, Welsh has {'1': 1}
+  EN: has failed to carry out, and
+  CY: bod y person y cyfeirir ato yn is-adran (1) wedi methu eu gwneud, a
+#82 asc/2026/6 schedule/18/paragraph/12/2/b :: English has {}, Welsh has {'1': 1}
+  EN: is subject to any interim order made by the High Court under section 377(7) to suspend the operation of the order.
+  CY: mae is-baragraff (1) yn ddarostyngedig i unrhyw orchymyn interim a wneir gan yr Uchel Lys o dan adran 377(7) i atal dros dro weithrediad y gorchymyn.
+#83 asc/2026/6 schedule/18/paragraph/12/2 :: English has {'1': 1}, Welsh has {}
+  EN: But sub-paragraph (1)—
+  CY: Ond—
+#84 asc/2026/6 schedule/18/paragraph/12/2/a :: English has {}, Welsh has {'1': 1}
+  EN: does not apply where the order is subject to special parliamentary procedure, and
+  CY: nid yw is-baragraff (1) yn gymwys pan fo’r gorchymyn yn ddarostyngedig i weithdrefn arbennig Senedd y Deyrnas Unedig, a
+#85 asc/2026/7 schedule/5/paragraph/23 :: English has {'2': 1}, Welsh has {}
+  EN: Until the provision mentioned in the first column of the Table is fully in force in relation to Wales, the modification of the principal Act set out in the corresponding entry in the second column has effect. Provision not fully in force for Wales Modification of principal Act Section 26(2) of NPA 2017 Sections 324(3)(c)(ii), 346(3)(c)(ii) and 348(3)(c)(ii) are to be read as if for “, 25 or 27” th
+  CY: Hyd nes y bo’r ddarpariaeth a grybwyllir yng ngholofn gyntaf y Tabl mewn grym yn llawn o ran Cymru, mae’r addasiad i’r brif Ddeddf a nodir yn y cofnod cyfatebol yn yr ail golofn yn cael effaith. Darpariaeth nad yw mewn grym yn llawn ar gyfer Cymru Addasiad i’r brif Ddeddf Adran 26(2) o DCC 2017 Mae adrannau 324(3)(c)(ii), 346(3)(d)(ii) a 348(3)(c)(ii) i’w darllen fel pe bai “neu 25” wedi ei roi yn
+#86 mwa/2008/1 section/13 :: English has {}, Welsh has {'2006': 1}
+  EN: In this Measure— “a health care professional” (“proffesiynolyn gofal iechyd”) means a member of a profession (whether or not regulated by, or by virtue of, any enactment) which is concerned (wholly or partly) with the physical or mental health of individuals; “the health service in Wales” (“y gwasanaeth iechyd yng Nghymru”) means the health service continued under section 1(1) of the National Heal
+  CY: Yn y Mesur hwn— mae “anaf personol” (“personal injury”) yn cynnwys unrhyw glefyd ac unrhyw amhariad ar iechyd corfforol neu feddyliol unigolyn; mae i “claf” yr un ystyr â “patient” yn Neddf y Gwasanaeth Iechyd Gwladol (Cymru)  2006 (p.42) ; ystyr “y gwasanaeth iechyd yng Nghymru” (“the health service in Wales”) yw'r gwasanaeth iechyd a barheir o dan adran 1(1) o'r Ddeddf honno; ystyr “proffesiynol
+#87 mwa/2009/2 schedule/4 :: English has {}, Welsh has {'6': 1, '2A': 1, '4': 1, '29': 1}
+  EN: Short title and chapter Extent of repeal Audit Commission Act  1998 (c. 18)  In section 47A, subsection (5)(a). Local Government Act  1999 (c. 27)  In section 1, subsections (1)(k), (6) and (7). In section 2, subsection (5A). Section 2A. In section 3A, subsection (3)(b). Sections 4, 6, 7, 8A, 8B and 9. In section 10, subsection (5)(a). In section 10A, subsections (1)(a) and (4)(a). In section 13A,
+  CY: Yr enw byr a'r bennod Graddau'r diddymu Deddf y Comisiwn Archwilio  1998 (p. 18)  Yn adran 47A, is-adran (5)(a). Deddf Llywodraeth Leol  1999 (p. 27)  Yn adran 1, is-adran (1)(k), (6) a (7). Yn adran 2, is-adran (5A). Adran 2A. Yn adran 3A, is-adran (3)(b). Adrannau 4, 6, 7, 8A, 8B a 9. Yn adran 10, is-adran (5)(a). Yn adran 10A, is-adrannau (1)(a) a (4)(a). Yn adran 13A, is-adran (5). Yn adran 15
+#88 mwa/2009/3 section/9 :: English has {'4': 1}, Welsh has {'7': 1}
+  EN: Any regulations made under section 114A of the 1998 Act by the Assembly constituted by the Government of Wales Act 1998 or by the Welsh Ministers or which have effect as if made under that section by virtue of section 86(3) of the Education and Inspections Act 2006 and which have effect immediately before the commencement of this section have effect in relation to Wales after that commencement as 
+  CY: Mae unrhyw reoliadau a wnaed o dan adran 114A o Ddeddf 1998 gan y Cynulliad a gyfansoddwyd gan Ddeddf Llywodraeth Cymru 1998 neu gan Weinidogion Cymru neu sy'n effeithiol fel pe baent wedi'u gwneud o dan yr adran honno yn rhinwedd adran 86(3) o Ddeddf Addysg ac Arolygiadau 2006 ac sy'n effeithiol yn union cyn i'r adran hon gychwyn yn effeithiol o ran Cymru ar ôl iddi gychwyn fel pe baent wedi'u gw
+#89 mwa/2009/4 section/9/b :: English has {}, Welsh has {'6': 1, '1': 1}
+  EN: that the conduct in question is relevant to the Clerk’s functions under section 138 of the Act (Clerk to be the principal accounting officer for the Commission),
+  CY: bod yr ymddygiad o dan sylw yn berthnasol i swyddogaethau'r Clerc o dan adran 138 o'r Ddeddf (y Clerc i fod yn brif swyddog cyfrifyddu i'r Comisiwn), rhaid i'r Clerc fynegi'r sail honno mewn ysgrifen i'r Comisiynydd a rhaid i'r Comisiynydd drin yr ohebiaeth fel cwyn y mae adran 6(1)(a) yn gymwys iddi.
+#90 mwa/2009/4 section/9 :: English has {'6': 1, '1': 1}, Welsh has {}
+  EN: If the Clerk has reasonable grounds for suspecting— the Clerk must communicate those grounds in writing to the Commissioner and the Commissioner must treat the communication as a complaint to which section 6(1)(a) applies.
+  CY: Os oes gan y Clerc sail resymol dros amau—
+#91 mwa/2009/5 schedule/paragraph/12 :: English has {}, Welsh has {'6': 1}
+  EN: .
+  CY: Ar ôl is-adran (6) mewnosoder— .
+#92 mwa/2010/1 schedule/1/paragraph/16 :: English has {}, Welsh has {'41': 1}
+  EN: In section 29 (information databases: Wales) in subsection (8)(a) for “Part 10A of the Children Act  1989 (c. 41) ” substitute “Part 2 of the Children and Families (Wales) Measure 2010”.
+  CY: Yn adran 29 (cronfeydd data gwybodaeth: Cymru) yn is-adran (8)(a) yn lle “Part 10A of the  Children Act 1989 (c 41) ” rhodder “Part 2 of the Children and Families (Wales) Measure 2010”.
+#93 mwa/2010/4 schedule/2/paragraph/6 :: English has {'5': 1, '4': 1}, Welsh has {'3': 2}
+  EN: Paragraph 5 does not apply if it appears to the Assembly Commission that the person in question is disqualified from membership of the Board under section 4.
+  CY: Nid yw paragraff 3 yn gymwys os yw'n ymddangos i Gomisiwn y Cynulliad fod y person o dan sylw wedi'i anghymhwyso rhag bod yn aelod o'r Bwrdd o dan adran 3.
+#94 mwa/2011/1 schedule/11/paragraph/16/2 :: English has {'10': 1}, Welsh has {}
+  EN: A person is disqualified from appointment as a legally-qualified member of the Tribunal on grounds of previous appointment if the person has already been a legally-qualified member for a period of 10 years or more (whether in consecutive or non-consecutive appointments).
+  CY: Mae person wedi ei anghymhwyso rhag cael ei benodi'n aelod o'r Tribiwnlys wedi ymgymhwyso yn y gyfraith ar sail penodiad blaenorol os yw'r person eisoes wedi ei benodi'n aelod wedi ymgymhwyso yn y gyfraith am gyfnod o ddeng mlynedd neu fwy (boed mewn penodiadau olynol neu heb fod yn olynol).
+#95 mwa/2011/1 schedule/11/paragraph/16/3 :: English has {'10': 1}, Welsh has {}
+  EN: A person is disqualified from appointment as a lay member of the Tribunal on grounds of previous appointment if the person has already been a lay member for a period of 10 years or more (whether in consecutive or non-consecutive appointments).
+  CY: Mae person wedi ei anghymhwyso rhag cael ei benodi'n aelod lleyg ar sail penodiad blaenorol os yw'r person eisoes wedi ei benodi'n aelod lleyg am gyfnod o ddeng mlynedd neu fwy (boed mewn penodiadau olynol neu heb fod yn olynol).
+#96 mwa/2011/1 section/93/7/a :: English has {'1': 1}, Welsh has {}
+  EN: the complaint is made more than 1 year after the affected person became aware of the alleged conduct,
+  CY: os gwneir y gŵyn fwy na blwyddyn ar ôl i'r person yr effeithiwyd arno ddod yn ymwybodol o'r ymddygiad honedig,
+#97 mwa/2011/1 section/5/1 :: English has {}, Welsh has {'5': 1}
+  EN: The Commissioner must produce, in relation to each reporting period, a report on the position of the Welsh language in that period.
+  CY: Rhaid i'r Comisiynydd, mewn perthynas â phob cyfnod adrodd, lunio adroddiad 5-mlynedd ar sefyllfa'r Gymraeg yn y cyfnod hwnnw.
+#98 mwa/2011/1 schedule/11/paragraph/16/1 :: English has {'10': 1}, Welsh has {}
+  EN: A person is disqualified from appointment as President on grounds of previous appointment if the person has already been President for a period of 10 years or more (whether in consecutive or non-consecutive appointments).
+  CY: Mae person wedi ei anghymhwyso rhag cael ei benodi'n Llywydd ar sail penodiad blaenorol os yw'r person eisoes wedi ei benodi'n Llywydd am gyfnod o ddeng mlynedd neu fwy (boed mewn penodiadau olynol neu heb fod yn olynol).
+#99 mwa/2011/4 section/159/1 :: English has {'12': 1}, Welsh has {}
+  EN: In this Part— “annual report” (“adroddiad blynyddol”) has the meaning given in section 145; “co-opted member” (“aelod cyfetholedig”), in relation to a relevant authority, has the meaning given in section 144; “financial year” (“blwyddyn ariannol”) means a period of 12 months ending with 31 March; “member” (“aelod”) , in relation to a relevant authority, has the meaning given in section 144; “the P
+  CY: Yn y Rhan hon— mae i “adroddiad blynyddol” (“annual report”) yr ystyr a roddir yn adran 145; mae i “aelod” (“member”), mewn perthynas ag awdurdod perthnasol, yr ystyr a roddir yn adran 144; mae i “aelod cyfetholedig” (“co-opted member”), mewn perthynas ag awdurdod perthnasol, yr ystyr a roddir yn adran 144; mae i “awdurdod perthnasol” (“relevant authority”) yr ystyr a roddir yn adran 144 (ac mae c
+#100 mwa/2011/6 section/13 :: English has {'2008': 1}, Welsh has {}
+  EN: After 14L of the Learner Travel (Wales) Measure 2008 insert— .
+  CY: Ar ôl 14L o Fesur Teithio gan Ddysgwyr (Cymru) mewnosoder— .
+#101 mwa/2011/6 section/15/3 :: English has {}, Welsh has {'7': 2}
+  EN: In subsection (3), omit “or 8” and insert “, 8, 14B, 14C, 14D, 14E, 14F, 14H or 14L or Schedule A1”.
+  CY: Yn is-adran (3), hepgorer “adran 7 neu adran 8” a rhodder “7, 8, 14B, 14C, 14D, 14E, 14F, 14H neu 14L neu Atodlen A1”.

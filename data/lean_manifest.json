@@ -1,0 +1,912 @@
+{
+ "instruments": [
+  {
+   "inst": "anaw/2012/1",
+   "module": "ANAW_2012_1",
+   "provisions": 9,
+   "refs_in_force": 0,
+   "refs_prospective": 0,
+   "sibling_groups": 3,
+   "faults": 0
+  },
+  {
+   "inst": "anaw/2012/2",
+   "module": "ANAW_2012_2",
+   "provisions": 323,
+   "refs_in_force": 15,
+   "refs_prospective": 0,
+   "sibling_groups": 82,
+   "faults": 0
+  },
+  {
+   "inst": "anaw/2013/1",
+   "module": "ANAW_2013_1",
+   "provisions": 1888,
+   "refs_in_force": 252,
+   "refs_prospective": 0,
+   "sibling_groups": 496,
+   "faults": 0
+  },
+  {
+   "inst": "anaw/2013/2",
+   "module": "ANAW_2013_2",
+   "provisions": 258,
+   "refs_in_force": 26,
+   "refs_prospective": 0,
+   "sibling_groups": 68,
+   "faults": 0
+  },
+  {
+   "inst": "anaw/2013/3",
+   "module": "ANAW_2013_3",
+   "provisions": 1082,
+   "refs_in_force": 108,
+   "refs_prospective": 0,
+   "sibling_groups": 257,
+   "faults": 0
+  },
+  {
+   "inst": "anaw/2013/4",
+   "module": "ANAW_2013_4",
+   "provisions": 1402,
+   "refs_in_force": 168,
+   "refs_prospective": 0,
+   "sibling_groups": 351,
+   "faults": 1
+  },
+  {
+   "inst": "anaw/2013/5",
+   "module": "ANAW_2013_5",
+   "provisions": 243,
+   "refs_in_force": 26,
+   "refs_prospective": 0,
+   "sibling_groups": 63,
+   "faults": 0
+  },
+  {
+   "inst": "anaw/2013/6",
+   "module": "ANAW_2013_6",
+   "provisions": 1424,
+   "refs_in_force": 251,
+   "refs_prospective": 0,
+   "sibling_groups": 380,
+   "faults": 0
+  },
+  {
+   "inst": "anaw/2013/7",
+   "module": "ANAW_2013_7",
+   "provisions": 174,
+   "refs_in_force": 18,
+   "refs_prospective": 0,
+   "sibling_groups": 49,
+   "faults": 0
+  },
+  {
+   "inst": "anaw/2014/1",
+   "module": "ANAW_2014_1",
+   "provisions": 88,
+   "refs_in_force": 2,
+   "refs_prospective": 0,
+   "sibling_groups": 18,
+   "faults": 0
+  },
+  {
+   "inst": "anaw/2014/2",
+   "module": "ANAW_2014_2",
+   "provisions": 17,
+   "refs_in_force": 0,
+   "refs_prospective": 0,
+   "sibling_groups": 2,
+   "faults": 0
+  },
+  {
+   "inst": "anaw/2014/3",
+   "module": "ANAW_2014_3",
+   "provisions": 71,
+   "refs_in_force": 14,
+   "refs_prospective": 0,
+   "sibling_groups": 20,
+   "faults": 0
+  },
+  {
+   "inst": "anaw/2014/4",
+   "module": "ANAW_2014_4",
+   "provisions": 3311,
+   "refs_in_force": 467,
+   "refs_prospective": 0,
+   "sibling_groups": 912,
+   "faults": 0
+  },
+  {
+   "inst": "anaw/2014/5",
+   "module": "ANAW_2014_5",
+   "provisions": 683,
+   "refs_in_force": 81,
+   "refs_prospective": 2,
+   "sibling_groups": 180,
+   "faults": 0
+  },
+  {
+   "inst": "anaw/2014/6",
+   "module": "ANAW_2014_6",
+   "provisions": 159,
+   "refs_in_force": 15,
+   "refs_prospective": 0,
+   "sibling_groups": 41,
+   "faults": 0
+  },
+  {
+   "inst": "anaw/2014/7",
+   "module": "ANAW_2014_7",
+   "provisions": 1809,
+   "refs_in_force": 254,
+   "refs_prospective": 1,
+   "sibling_groups": 485,
+   "faults": 0
+  },
+  {
+   "inst": "anaw/2015/1",
+   "module": "ANAW_2015_1",
+   "provisions": 606,
+   "refs_in_force": 83,
+   "refs_prospective": 1,
+   "sibling_groups": 157,
+   "faults": 0
+  },
+  {
+   "inst": "anaw/2015/2",
+   "module": "ANAW_2015_2",
+   "provisions": 986,
+   "refs_in_force": 103,
+   "refs_prospective": 0,
+   "sibling_groups": 242,
+   "faults": 0
+  },
+  {
+   "inst": "anaw/2015/3",
+   "module": "ANAW_2015_3",
+   "provisions": 271,
+   "refs_in_force": 36,
+   "refs_prospective": 0,
+   "sibling_groups": 77,
+   "faults": 0
+  },
+  {
+   "inst": "anaw/2015/4",
+   "module": "ANAW_2015_4",
+   "provisions": 633,
+   "refs_in_force": 20,
+   "refs_prospective": 0,
+   "sibling_groups": 143,
+   "faults": 0
+  },
+  {
+   "inst": "anaw/2015/5",
+   "module": "ANAW_2015_5",
+   "provisions": 1083,
+   "refs_in_force": 122,
+   "refs_prospective": 0,
+   "sibling_groups": 289,
+   "faults": 0
+  },
+  {
+   "inst": "anaw/2015/6",
+   "module": "ANAW_2015_6",
+   "provisions": 71,
+   "refs_in_force": 1,
+   "refs_prospective": 0,
+   "sibling_groups": 3,
+   "faults": 0
+  },
+  {
+   "inst": "anaw/2016/1",
+   "module": "ANAW_2016_1",
+   "provisions": 3707,
+   "refs_in_force": 557,
+   "refs_prospective": 0,
+   "sibling_groups": 1012,
+   "faults": 0
+  },
+  {
+   "inst": "anaw/2016/2",
+   "module": "ANAW_2016_2",
+   "provisions": 2925,
+   "refs_in_force": 397,
+   "refs_prospective": 15,
+   "sibling_groups": 790,
+   "faults": 0
+  },
+  {
+   "inst": "anaw/2016/3",
+   "module": "ANAW_2016_3",
+   "provisions": 1330,
+   "refs_in_force": 74,
+   "refs_prospective": 49,
+   "sibling_groups": 239,
+   "faults": 0
+  },
+  {
+   "inst": "anaw/2016/4",
+   "module": "ANAW_2016_4",
+   "provisions": 66,
+   "refs_in_force": 0,
+   "refs_prospective": 0,
+   "sibling_groups": 0,
+   "faults": 0
+  },
+  {
+   "inst": "anaw/2016/5",
+   "module": "ANAW_2016_5",
+   "provisions": 10,
+   "refs_in_force": 2,
+   "refs_prospective": 0,
+   "sibling_groups": 3,
+   "faults": 0
+  },
+  {
+   "inst": "anaw/2016/6",
+   "module": "ANAW_2016_6",
+   "provisions": 2311,
+   "refs_in_force": 299,
+   "refs_prospective": 0,
+   "sibling_groups": 680,
+   "faults": 3
+  },
+  {
+   "inst": "anaw/2017/1",
+   "module": "ANAW_2017_1",
+   "provisions": 4469,
+   "refs_in_force": 517,
+   "refs_prospective": 0,
+   "sibling_groups": 1145,
+   "faults": 0
+  },
+  {
+   "inst": "anaw/2017/2",
+   "module": "ANAW_2017_2",
+   "provisions": 1675,
+   "refs_in_force": 194,
+   "refs_prospective": 36,
+   "sibling_groups": 379,
+   "faults": 0
+  },
+  {
+   "inst": "anaw/2017/3",
+   "module": "ANAW_2017_3",
+   "provisions": 1084,
+   "refs_in_force": 108,
+   "refs_prospective": 0,
+   "sibling_groups": 291,
+   "faults": 0
+  },
+  {
+   "inst": "anaw/2017/4",
+   "module": "ANAW_2017_4",
+   "provisions": 10,
+   "refs_in_force": 2,
+   "refs_prospective": 0,
+   "sibling_groups": 2,
+   "faults": 0
+  },
+  {
+   "inst": "anaw/2018/1",
+   "module": "ANAW_2018_1",
+   "provisions": 105,
+   "refs_in_force": 8,
+   "refs_prospective": 0,
+   "sibling_groups": 20,
+   "faults": 2
+  },
+  {
+   "inst": "anaw/2018/2",
+   "module": "ANAW_2018_2",
+   "provisions": 1535,
+   "refs_in_force": 208,
+   "refs_prospective": 0,
+   "sibling_groups": 392,
+   "faults": 0
+  },
+  {
+   "inst": "anaw/2018/3",
+   "module": "ANAW_2018_3",
+   "provisions": 51,
+   "refs_in_force": 0,
+   "refs_prospective": 0,
+   "sibling_groups": 0,
+   "faults": 0
+  },
+  {
+   "inst": "anaw/2018/4",
+   "module": "ANAW_2018_4",
+   "provisions": 137,
+   "refs_in_force": 6,
+   "refs_prospective": 0,
+   "sibling_groups": 29,
+   "faults": 0
+  },
+  {
+   "inst": "anaw/2018/5",
+   "module": "ANAW_2018_5",
+   "provisions": 284,
+   "refs_in_force": 39,
+   "refs_prospective": 0,
+   "sibling_groups": 80,
+   "faults": 0
+  },
+  {
+   "inst": "anaw/2019/1",
+   "module": "ANAW_2019_1",
+   "provisions": 83,
+   "refs_in_force": 2,
+   "refs_prospective": 9,
+   "sibling_groups": 3,
+   "faults": 0
+  },
+  {
+   "inst": "anaw/2019/2",
+   "module": "ANAW_2019_2",
+   "provisions": 419,
+   "refs_in_force": 57,
+   "refs_prospective": 0,
+   "sibling_groups": 114,
+   "faults": 0
+  },
+  {
+   "inst": "anaw/2019/3",
+   "module": "ANAW_2019_3",
+   "provisions": 1461,
+   "refs_in_force": 167,
+   "refs_prospective": 0,
+   "sibling_groups": 384,
+   "faults": 0
+  },
+  {
+   "inst": "anaw/2019/4",
+   "module": "ANAW_2019_4",
+   "provisions": 740,
+   "refs_in_force": 106,
+   "refs_prospective": 0,
+   "sibling_groups": 225,
+   "faults": 0
+  },
+  {
+   "inst": "anaw/2020/1",
+   "module": "ANAW_2020_1",
+   "provisions": 444,
+   "refs_in_force": 15,
+   "refs_prospective": 0,
+   "sibling_groups": 106,
+   "faults": 0
+  },
+  {
+   "inst": "anaw/2020/2",
+   "module": "ANAW_2020_2",
+   "provisions": 22,
+   "refs_in_force": 0,
+   "refs_prospective": 0,
+   "sibling_groups": 6,
+   "faults": 0
+  },
+  {
+   "inst": "anaw/2020/3",
+   "module": "ANAW_2020_3",
+   "provisions": 24,
+   "refs_in_force": 6,
+   "refs_prospective": 0,
+   "sibling_groups": 6,
+   "faults": 0
+  },
+  {
+   "inst": "asc/2020/1",
+   "module": "ASC_2020_1",
+   "provisions": 461,
+   "refs_in_force": 46,
+   "refs_prospective": 0,
+   "sibling_groups": 113,
+   "faults": 0
+  },
+  {
+   "inst": "asc/2020/2",
+   "module": "ASC_2020_2",
+   "provisions": 157,
+   "refs_in_force": 11,
+   "refs_prospective": 0,
+   "sibling_groups": 48,
+   "faults": 0
+  },
+  {
+   "inst": "asc/2021/1",
+   "module": "ASC_2021_1",
+   "provisions": 3000,
+   "refs_in_force": 302,
+   "refs_prospective": 0,
+   "sibling_groups": 725,
+   "faults": 1
+  },
+  {
+   "inst": "asc/2021/2",
+   "module": "ASC_2021_2",
+   "provisions": 22,
+   "refs_in_force": 0,
+   "refs_prospective": 0,
+   "sibling_groups": 0,
+   "faults": 0
+  },
+  {
+   "inst": "asc/2021/3",
+   "module": "ASC_2021_3",
+   "provisions": 258,
+   "refs_in_force": 6,
+   "refs_prospective": 0,
+   "sibling_groups": 65,
+   "faults": 0
+  },
+  {
+   "inst": "asc/2021/4",
+   "module": "ASC_2021_4",
+   "provisions": 1119,
+   "refs_in_force": 135,
+   "refs_prospective": 0,
+   "sibling_groups": 302,
+   "faults": 0
+  },
+  {
+   "inst": "asc/2022/1",
+   "module": "ASC_2022_1",
+   "provisions": 2245,
+   "refs_in_force": 268,
+   "refs_prospective": 6,
+   "sibling_groups": 565,
+   "faults": 0
+  },
+  {
+   "inst": "asc/2022/2",
+   "module": "ASC_2022_2",
+   "provisions": 89,
+   "refs_in_force": 11,
+   "refs_prospective": 0,
+   "sibling_groups": 25,
+   "faults": 0
+  },
+  {
+   "inst": "asc/2023/1",
+   "module": "ASC_2023_1",
+   "provisions": 421,
+   "refs_in_force": 64,
+   "refs_prospective": 0,
+   "sibling_groups": 112,
+   "faults": 0
+  },
+  {
+   "inst": "asc/2023/2",
+   "module": "ASC_2023_2",
+   "provisions": 196,
+   "refs_in_force": 32,
+   "refs_prospective": 0,
+   "sibling_groups": 58,
+   "faults": 0
+  },
+  {
+   "inst": "asc/2023/3",
+   "module": "ASC_2023_3",
+   "provisions": 3660,
+   "refs_in_force": 391,
+   "refs_prospective": 0,
+   "sibling_groups": 1018,
+   "faults": 0
+  },
+  {
+   "inst": "asc/2023/4",
+   "module": "ASC_2023_4",
+   "provisions": 740,
+   "refs_in_force": 110,
+   "refs_prospective": 0,
+   "sibling_groups": 177,
+   "faults": 0
+  },
+  {
+   "inst": "asc/2024/1",
+   "module": "ASC_2024_1",
+   "provisions": 14,
+   "refs_in_force": 0,
+   "refs_prospective": 0,
+   "sibling_groups": 3,
+   "faults": 0
+  },
+  {
+   "inst": "asc/2024/2",
+   "module": "ASC_2024_2",
+   "provisions": 332,
+   "refs_in_force": 32,
+   "refs_prospective": 0,
+   "sibling_groups": 90,
+   "faults": 0
+  },
+  {
+   "inst": "asc/2024/3",
+   "module": "ASC_2024_3",
+   "provisions": 2059,
+   "refs_in_force": 224,
+   "refs_prospective": 0,
+   "sibling_groups": 566,
+   "faults": 0
+  },
+  {
+   "inst": "asc/2024/4",
+   "module": "ASC_2024_4",
+   "provisions": 455,
+   "refs_in_force": 32,
+   "refs_prospective": 0,
+   "sibling_groups": 116,
+   "faults": 0
+  },
+  {
+   "inst": "asc/2024/5",
+   "module": "ASC_2024_5",
+   "provisions": 772,
+   "refs_in_force": 50,
+   "refs_prospective": 0,
+   "sibling_groups": 193,
+   "faults": 0
+  },
+  {
+   "inst": "asc/2024/6",
+   "module": "ASC_2024_6",
+   "provisions": 432,
+   "refs_in_force": 37,
+   "refs_prospective": 0,
+   "sibling_groups": 87,
+   "faults": 0
+  },
+  {
+   "inst": "asc/2025/1",
+   "module": "ASC_2025_1",
+   "provisions": 380,
+   "refs_in_force": 12,
+   "refs_prospective": 0,
+   "sibling_groups": 98,
+   "faults": 0
+  },
+  {
+   "inst": "asc/2025/2",
+   "module": "ASC_2025_2",
+   "provisions": 835,
+   "refs_in_force": 56,
+   "refs_prospective": 36,
+   "sibling_groups": 137,
+   "faults": 0
+  },
+  {
+   "inst": "asc/2025/3",
+   "module": "ASC_2025_3",
+   "provisions": 447,
+   "refs_in_force": 4,
+   "refs_prospective": 0,
+   "sibling_groups": 112,
+   "faults": 0
+  },
+  {
+   "inst": "asc/2025/4",
+   "module": "ASC_2025_4",
+   "provisions": 1141,
+   "refs_in_force": 17,
+   "refs_prospective": 146,
+   "sibling_groups": 42,
+   "faults": 0
+  },
+  {
+   "inst": "asc/2025/5",
+   "module": "ASC_2025_5",
+   "provisions": 965,
+   "refs_in_force": 97,
+   "refs_prospective": 15,
+   "sibling_groups": 259,
+   "faults": 1
+  },
+  {
+   "inst": "asc/2026/1",
+   "module": "ASC_2026_1",
+   "provisions": 11,
+   "refs_in_force": 0,
+   "refs_prospective": 0,
+   "sibling_groups": 3,
+   "faults": 0
+  },
+  {
+   "inst": "asc/2026/10",
+   "module": "ASC_2026_10",
+   "provisions": 992,
+   "refs_in_force": 4,
+   "refs_prospective": 93,
+   "sibling_groups": 16,
+   "faults": 0
+  },
+  {
+   "inst": "asc/2026/11",
+   "module": "ASC_2026_11",
+   "provisions": 118,
+   "refs_in_force": 1,
+   "refs_prospective": 12,
+   "sibling_groups": 4,
+   "faults": 0
+  },
+  {
+   "inst": "asc/2026/2",
+   "module": "ASC_2026_2",
+   "provisions": 690,
+   "refs_in_force": 50,
+   "refs_prospective": 23,
+   "sibling_groups": 92,
+   "faults": 0
+  },
+  {
+   "inst": "asc/2026/3",
+   "module": "ASC_2026_3",
+   "provisions": 344,
+   "refs_in_force": 5,
+   "refs_prospective": 4,
+   "sibling_groups": 13,
+   "faults": 0
+  },
+  {
+   "inst": "asc/2026/4",
+   "module": "ASC_2026_4",
+   "provisions": 741,
+   "refs_in_force": 44,
+   "refs_prospective": 46,
+   "sibling_groups": 122,
+   "faults": 0
+  },
+  {
+   "inst": "asc/2026/5",
+   "module": "ASC_2026_5",
+   "provisions": 2460,
+   "refs_in_force": 30,
+   "refs_prospective": 261,
+   "sibling_groups": 68,
+   "faults": 0
+  },
+  {
+   "inst": "asc/2026/6",
+   "module": "ASC_2026_6",
+   "provisions": 6481,
+   "refs_in_force": 11,
+   "refs_prospective": 785,
+   "sibling_groups": 29,
+   "faults": 0
+  },
+  {
+   "inst": "asc/2026/7",
+   "module": "ASC_2026_7",
+   "provisions": 2196,
+   "refs_in_force": 26,
+   "refs_prospective": 4,
+   "sibling_groups": 18,
+   "faults": 0
+  },
+  {
+   "inst": "asc/2026/8",
+   "module": "ASC_2026_8",
+   "provisions": 145,
+   "refs_in_force": 24,
+   "refs_prospective": 0,
+   "sibling_groups": 43,
+   "faults": 0
+  },
+  {
+   "inst": "asc/2026/9",
+   "module": "ASC_2026_9",
+   "provisions": 399,
+   "refs_in_force": 17,
+   "refs_prospective": 12,
+   "sibling_groups": 51,
+   "faults": 0
+  },
+  {
+   "inst": "mwa/2008/1",
+   "module": "MWA_2008_1",
+   "provisions": 131,
+   "refs_in_force": 26,
+   "refs_prospective": 0,
+   "sibling_groups": 33,
+   "faults": 0
+  },
+  {
+   "inst": "mwa/2008/2",
+   "module": "MWA_2008_2",
+   "provisions": 771,
+   "refs_in_force": 67,
+   "refs_prospective": 0,
+   "sibling_groups": 194,
+   "faults": 0
+  },
+  {
+   "inst": "mwa/2009/1",
+   "module": "MWA_2009_1",
+   "provisions": 185,
+   "refs_in_force": 8,
+   "refs_prospective": 0,
+   "sibling_groups": 36,
+   "faults": 0
+  },
+  {
+   "inst": "mwa/2009/2",
+   "module": "MWA_2009_2",
+   "provisions": 594,
+   "refs_in_force": 67,
+   "refs_prospective": 0,
+   "sibling_groups": 148,
+   "faults": 2
+  },
+  {
+   "inst": "mwa/2009/3",
+   "module": "MWA_2009_3",
+   "provisions": 74,
+   "refs_in_force": 6,
+   "refs_prospective": 0,
+   "sibling_groups": 19,
+   "faults": 0
+  },
+  {
+   "inst": "mwa/2009/4",
+   "module": "MWA_2009_4",
+   "provisions": 310,
+   "refs_in_force": 42,
+   "refs_prospective": 0,
+   "sibling_groups": 81,
+   "faults": 0
+  },
+  {
+   "inst": "mwa/2009/5",
+   "module": "MWA_2009_5",
+   "provisions": 125,
+   "refs_in_force": 4,
+   "refs_prospective": 0,
+   "sibling_groups": 31,
+   "faults": 0
+  },
+  {
+   "inst": "mwa/2010/1",
+   "module": "MWA_2010_1",
+   "provisions": 760,
+   "refs_in_force": 87,
+   "refs_prospective": 20,
+   "sibling_groups": 166,
+   "faults": 0
+  },
+  {
+   "inst": "mwa/2010/2",
+   "module": "MWA_2010_2",
+   "provisions": 19,
+   "refs_in_force": 0,
+   "refs_prospective": 0,
+   "sibling_groups": 0,
+   "faults": 0
+  },
+  {
+   "inst": "mwa/2010/3",
+   "module": "MWA_2010_3",
+   "provisions": 237,
+   "refs_in_force": 21,
+   "refs_prospective": 0,
+   "sibling_groups": 59,
+   "faults": 0
+  },
+  {
+   "inst": "mwa/2010/4",
+   "module": "MWA_2010_4",
+   "provisions": 174,
+   "refs_in_force": 30,
+   "refs_prospective": 0,
+   "sibling_groups": 41,
+   "faults": 0
+  },
+  {
+   "inst": "mwa/2010/5",
+   "module": "MWA_2010_5",
+   "provisions": 12,
+   "refs_in_force": 0,
+   "refs_prospective": 0,
+   "sibling_groups": 0,
+   "faults": 0
+  },
+  {
+   "inst": "mwa/2010/6",
+   "module": "MWA_2010_6",
+   "provisions": 34,
+   "refs_in_force": 1,
+   "refs_prospective": 0,
+   "sibling_groups": 8,
+   "faults": 0
+  },
+  {
+   "inst": "mwa/2010/7",
+   "module": "MWA_2010_7",
+   "provisions": 439,
+   "refs_in_force": 82,
+   "refs_prospective": 0,
+   "sibling_groups": 122,
+   "faults": 0
+  },
+  {
+   "inst": "mwa/2010/8",
+   "module": "MWA_2010_8",
+   "provisions": 227,
+   "refs_in_force": 22,
+   "refs_prospective": 0,
+   "sibling_groups": 62,
+   "faults": 0
+  },
+  {
+   "inst": "mwa/2011/1",
+   "module": "MWA_2011_1",
+   "provisions": 2362,
+   "refs_in_force": 226,
+   "refs_prospective": 0,
+   "sibling_groups": 658,
+   "faults": 0
+  },
+  {
+   "inst": "mwa/2011/2",
+   "module": "MWA_2011_2",
+   "provisions": 416,
+   "refs_in_force": 16,
+   "refs_prospective": 0,
+   "sibling_groups": 91,
+   "faults": 0
+  },
+  {
+   "inst": "mwa/2011/3",
+   "module": "MWA_2011_3",
+   "provisions": 35,
+   "refs_in_force": 0,
+   "refs_prospective": 0,
+   "sibling_groups": 0,
+   "faults": 0
+  },
+  {
+   "inst": "mwa/2011/4",
+   "module": "MWA_2011_4",
+   "provisions": 1182,
+   "refs_in_force": 111,
+   "refs_prospective": 17,
+   "sibling_groups": 263,
+   "faults": 0
+  },
+  {
+   "inst": "mwa/2011/5",
+   "module": "MWA_2011_5",
+   "provisions": 200,
+   "refs_in_force": 0,
+   "refs_prospective": 0,
+   "sibling_groups": 29,
+   "faults": 0
+  },
+  {
+   "inst": "mwa/2011/6",
+   "module": "MWA_2011_6",
+   "provisions": 34,
+   "refs_in_force": 0,
+   "refs_prospective": 0,
+   "sibling_groups": 5,
+   "faults": 0
+  },
+  {
+   "inst": "mwa/2011/7",
+   "module": "MWA_2011_7",
+   "provisions": 251,
+   "refs_in_force": 26,
+   "refs_prospective": 0,
+   "sibling_groups": 63,
+   "faults": 1
+  }
+ ],
+ "excluded": {
+  "missing": 29,
+  "unverifiable": 40,
+  "external?": 61,
+  "repealed": 1,
+  "spent-commencement": 9,
+  "spent-amendment": 5
+ }
+}

@@ -1,0 +1,7 @@
+.lake/
+__pycache__/
+data/raw/
+data/enacted/
+data/pdf/
+data/model*.json
+data/texts.json

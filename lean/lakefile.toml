@@ -1,0 +1,6 @@
+name = "WelshLaw"
+version = "0.1.0"
+defaultTargets = ["WelshLaw"]
+
+[[lean_lib]]
+name = "WelshLaw"

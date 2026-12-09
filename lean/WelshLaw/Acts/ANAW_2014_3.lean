@@ -1,0 +1,173 @@
+import WelshLaw.Basic
+set_option maxRecDepth 200000
+set_option maxHeartbeats 0
+/-! Control of Horses (Wales) Act 2014 (anaw/2014/3), as published on legislation.gov.uk (revised, 2014-01-28). 71 provisions. -/
+namespace WelshLaw.ANAW_2014_3
+open WelshLaw
+
+/-- Printed path of every provision (and of every unresolved reference target), by id. -/
+def paths : List (Nat × String) := [
+  (0, "section/1"),
+  (1, "section/1/a"),
+  (2, "section/1/b"),
+  (3, "section/2"),
+  (4, "section/2/1"),
+  (5, "section/2/2"),
+  (6, "section/2/2/a"),
+  (7, "section/2/2/b"),
+  (8, "section/3"),
+  (9, "section/3/1"),
+  (10, "section/3/1/a"),
+  (11, "section/3/1/b"),
+  (12, "section/3/2"),
+  (13, "section/3/3"),
+  (14, "section/3/3/a"),
+  (15, "section/3/3/b"),
+  (16, "section/3/4"),
+  (17, "section/3/5"),
+  (18, "section/3/5/a"),
+  (19, "section/3/5/b"),
+  (20, "section/3/5/c"),
+  (21, "section/3/6"),
+  (22, "section/3/6/a"),
+  (23, "section/3/6/b"),
+  (24, "section/3/7"),
+  (25, "section/4"),
+  (26, "section/4/1"),
+  (27, "section/4/2"),
+  (28, "section/4/3"),
+  (29, "section/4/3/a"),
+  (30, "section/4/3/b"),
+  (31, "section/5"),
+  (32, "section/5/1"),
+  (33, "section/5/1/a"),
+  (34, "section/5/1/b"),
+  (35, "section/5/2"),
+  (36, "section/5/2/a"),
+  (37, "section/5/2/b"),
+  (38, "section/5/3"),
+  (39, "section/5/4"),
+  (40, "section/5/5"),
+  (41, "section/5/6"),
+  (42, "section/5/7"),
+  (43, "section/5/7/a"),
+  (44, "section/5/7/b"),
+  (45, "section/6"),
+  (46, "section/6/1"),
+  (47, "section/6/2"),
+  (48, "section/6/2/a"),
+  (49, "section/6/2/b"),
+  (50, "section/6/2/c"),
+  (51, "section/6/2/d"),
+  (52, "section/6/3"),
+  (53, "section/7"),
+  (54, "section/7/1"),
+  (55, "section/7/1/a"),
+  (56, "section/7/1/b"),
+  (57, "section/7/2"),
+  (58, "section/7/3"),
+  (59, "section/7/4"),
+  (60, "section/7/5"),
+  (61, "section/7/6"),
+  (62, "section/7/7"),
+  (63, "section/8"),
+  (64, "section/8/a"),
+  (65, "section/8/b"),
+  (66, "section/8/c"),
+  (67, "section/9"),
+  (68, "section/10"),
+  (69, "section/10/1"),
+  (70, "section/10/2")
+]
+
+def provisions : List (Nat × Status) := [
+  (0, .inForce),
+  (1, .inForce),
+  (2, .inForce),
+  (3, .inForce),
+  (4, .inForce),
+  (5, .inForce),
+  (6, .inForce),
+  (7, .inForce),
+  (8, .inForce),
+  (9, .inForce),
+  (10, .inForce),
+  (11, .inForce),
+  (12, .inForce),
+  (13, .inForce),
+  (14, .inForce),
+  (15, .inForce),
+  (16, .inForce),
+  (17, .inForce),
+  (18, .inForce),
+  (19, .inForce),
+  (20, .inForce),
+  (21, .inForce),
+  (22, .inForce),
+  (23, .inForce),
+  (24, .inForce),
+  (25, .inForce),
+  (26, .inForce),
+  (27, .inForce),
+  (28, .inForce),
+  (29, .inForce),
+  (30, .inForce),
+  (31, .inForce),
+  (32, .inForce),
+  (33, .inForce),
+  (34, .inForce),
+  (35, .inForce),
+  (36, .inForce),
+  (37, .inForce),
+  (38, .inForce),
+  (39, .inForce),
+  (40, .inForce),
+  (41, .inForce),
+  (42, .inForce),
+  (43, .inForce),
+  (44, .inForce),
+  (45, .inForce),
+  (46, .inForce),
+  (47, .inForce),
+  (48, .inForce),
+  (49, .inForce),
+  (50, .inForce),
+  (51, .inForce),
+  (52, .inForce),
+  (53, .inForce),
+  (54, .inForce),
+  (55, .inForce),
+  (56, .inForce),
+  (57, .inForce),
+  (58, .inForce),
+  (59, .inForce),
+  (60, .inForce),
+  (61, .inForce),
+  (62, .inForce),
+  (63, .inForce),
+  (64, .inForce),
+  (65, .inForce),
+  (66, .inForce),
+  (67, .inForce),
+  (68, .inForce),
+  (69, .inForce),
+  (70, .inForce)
+]
+
+def mask : Nat := maskOf isInForce provisions
+def existsMask : Nat := maskOf (fun _ => true) provisions
+def inForce (i : Nat) : Bool := member mask i
+def exists_ (i : Nat) : Bool := member existsMask i
+
+/-- Targets of references (from any Welsh Act or Measure) that resolve to an in-force provision. -/
+def refsInForce : List Nat := [3, 9, 13, 16, 25, 26, 28, 31, 39, 40, 42, 53, 57, 58]
+def refsProspective : List Nat := []
+
+theorem refs_in_force : refsInForce.all inForce = true := by decide +kernel
+theorem refs_prospective : refsProspective.all exists_ = true := by decide +kernel
+
+/-- Printed numbers of in-force siblings, coded as Nats. -/
+def siblingNumbers : List (List Nat) := [[0, 1], [2, 3], [0, 1], [2, 3, 4, 5, 6, 7, 8], [0, 1], [0, 1], [0, 1, 9], [0, 1], [2, 3, 4], [0, 1], [2, 3, 4, 5, 6, 7, 8], [0, 1], [0, 1], [0, 1], [2, 3, 4], [0, 1, 9, 10], [2, 3, 4, 5, 6, 7, 8], [0, 1], [0, 1, 9], [2, 3]]
+theorem numbering_ok : siblingNumbers.all (fun g => decide g.Nodup) = true := by decide +kernel
+
+end WelshLaw.ANAW_2014_3

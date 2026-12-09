@@ -1,0 +1,173 @@
+import WelshLaw.Basic
+set_option maxRecDepth 200000
+set_option maxHeartbeats 0
+/-! Local Government (Wales) Act 2015 (anaw/2015/6), as published on legislation.gov.uk (revised, 2025-04-01). 71 provisions. -/
+namespace WelshLaw.ANAW_2015_6
+open WelshLaw
+
+/-- Printed path of every provision (and of every unresolved reference target), by id. -/
+def paths : List (Nat × String) := [
+  (0, "crossheading/introductory"),
+  (1, "section/1"),
+  (2, "section/1/1"),
+  (3, "section/1/2"),
+  (4, "section/1/2/a"),
+  (5, "section/1/2/b"),
+  (6, "section/1/2/c"),
+  (7, "section/1/2/d"),
+  (8, "section/1/2/e"),
+  (9, "section/2"),
+  (10, "crossheading/voluntary-mergers-of-local-authorities"),
+  (11, "section/3"),
+  (12, "section/4"),
+  (13, "section/5"),
+  (14, "section/6"),
+  (15, "section/7"),
+  (16, "section/8"),
+  (17, "section/9"),
+  (18, "section/10"),
+  (19, "crossheading/transition-committees"),
+  (20, "section/11"),
+  (21, "section/12"),
+  (22, "section/13"),
+  (23, "section/14"),
+  (24, "section/15"),
+  (25, "crossheading/electoral-arrangements-etc-for-new-principal-areas"),
+  (26, "section/16"),
+  (27, "section/17"),
+  (28, "section/18"),
+  (29, "section/19"),
+  (30, "section/20"),
+  (31, "section/21"),
+  (32, "section/22"),
+  (33, "section/23"),
+  (34, "section/24"),
+  (35, "crossheading/remuneration-etc-arrangements-for-new-principal-local-authorities"),
+  (36, "section/25"),
+  (37, "section/26"),
+  (38, "section/27"),
+  (39, "section/28"),
+  (40, "crossheading/restraints-on-transactions-and-recruitment-etc-by-merging-authorities"),
+  (41, "section/29"),
+  (42, "section/30"),
+  (43, "section/31"),
+  (44, "section/32"),
+  (45, "section/33"),
+  (46, "section/34"),
+  (47, "section/35"),
+  (48, "section/36"),
+  (49, "crossheading/information-requirements"),
+  (50, "section/37"),
+  (51, "section/38"),
+  (52, "crossheading/other-provisions-relating-to-independent-remuneration-panel-for-wales"),
+  (53, "section/39"),
+  (54, "section/40"),
+  (55, "section/41"),
+  (56, "crossheading/miscellaneous"),
+  (57, "section/42"),
+  (58, "section/42/1"),
+  (59, "section/42/2"),
+  (60, "section/42/3"),
+  (61, "section/42/4"),
+  (62, "section/42/5"),
+  (63, "section/43"),
+  (64, "crossheading/supplementary"),
+  (65, "section/44"),
+  (66, "section/45"),
+  (67, "section/46"),
+  (68, "section/46/1"),
+  (69, "section/46/2"),
+  (70, "section/47")
+]
+
+def provisions : List (Nat × Status) := [
+  (0, .inForce),
+  (1, .inForce),
+  (2, .repealed),
+  (3, .inForce),
+  (4, .repealed),
+  (5, .repealed),
+  (6, .repealed),
+  (7, .inForce),
+  (8, .repealed),
+  (9, .repealed),
+  (10, .inForce),
+  (11, .repealed),
+  (12, .repealed),
+  (13, .repealed),
+  (14, .repealed),
+  (15, .repealed),
+  (16, .repealed),
+  (17, .repealed),
+  (18, .repealed),
+  (19, .inForce),
+  (20, .repealed),
+  (21, .repealed),
+  (22, .repealed),
+  (23, .repealed),
+  (24, .repealed),
+  (25, .inForce),
+  (26, .repealed),
+  (27, .repealed),
+  (28, .repealed),
+  (29, .repealed),
+  (30, .repealed),
+  (31, .repealed),
+  (32, .repealed),
+  (33, .repealed),
+  (34, .repealed),
+  (35, .inForce),
+  (36, .repealed),
+  (37, .repealed),
+  (38, .repealed),
+  (39, .repealed),
+  (40, .inForce),
+  (41, .repealed),
+  (42, .repealed),
+  (43, .repealed),
+  (44, .repealed),
+  (45, .repealed),
+  (46, .repealed),
+  (47, .repealed),
+  (48, .repealed),
+  (49, .inForce),
+  (50, .repealed),
+  (51, .repealed),
+  (52, .inForce),
+  (53, .repealed),
+  (54, .repealed),
+  (55, .repealed),
+  (56, .inForce),
+  (57, .inForce),
+  (58, .inForce),
+  (59, .inForce),
+  (60, .inForce),
+  (61, .inForce),
+  (62, .inForce),
+  (63, .repealed),
+  (64, .inForce),
+  (65, .repealed),
+  (66, .repealed),
+  (67, .inForce),
+  (68, .inForce),
+  (69, .inForce),
+  (70, .inForce)
+]
+
+def mask : Nat := maskOf isInForce provisions
+def existsMask : Nat := maskOf (fun _ => true) provisions
+def inForce (i : Nat) : Bool := member mask i
+def exists_ (i : Nat) : Bool := member existsMask i
+
+/-- Targets of references (from any Welsh Act or Measure) that resolve to an in-force provision. -/
+def refsInForce : List Nat := [57]
+def refsProspective : List Nat := []
+
+theorem refs_in_force : refsInForce.all inForce = true := by decide +kernel
+theorem refs_prospective : refsProspective.all exists_ = true := by decide +kernel
+
+/-- Printed numbers of in-force siblings, coded as Nats. -/
+def siblingNumbers : List (List Nat) := [[0, 1, 2, 3, 4], [5, 6], [0, 1]]
+theorem numbering_ok : siblingNumbers.all (fun g => decide g.Nodup) = true := by decide +kernel
+
+end WelshLaw.ANAW_2015_6

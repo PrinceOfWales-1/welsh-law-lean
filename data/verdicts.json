@@ -1,0 +1,16 @@
+{
+ "reference_faults": [
+  {"from_inst":"anaw/2016/6","src":"section/187A/1/e","target":"section/172/1/d","kind":"missing","why":"section 172(1) has only paragraphs (a) and (b); inserted by anaw 2017/1 Sch. 23 para. 66 (1.4.2018)"},
+  {"from_inst":"anaw/2016/6","src":"section/187A/1/e","target":"section/172/1/e","kind":"missing","why":"section 172(1) has only paragraphs (a) and (b); inserted by anaw 2017/1 Sch. 23 para. 66 (1.4.2018)"},
+  {"from_inst":"asc/2025/5","src":"schedule/1/paragraph/4/2","target":"schedule/1/paragraph/4/b","kind":"missing","why":"paragraph 4 has sub-paragraphs (1) and (2); (b) is a paragraph of sub-paragraph (1); wrong since enactment"},
+  {"from_inst":"anaw/2016/6","src":"section/193","target":"section/159/2","kind":"missing","why":"index entry; section 159 omitted by anaw 2017/1 Sch. 23 para. 59 (25.1.2018)"},
+  {"from_inst":"mwa/2009/2","src":"section/19/1/d","target":"section/33","kind":"repealed","why":"section 33 omitted by asc 2021/1 s. 113(h) (1.4.2021); section 19(1)(d) left in force"},
+  {"from_inst":"mwa/2009/2","src":"section/25/5/c","target":"section/23/7","kind":"missing","why":"section 23 omitted by asc 2021/1 s. 113(f) (1.4.2021); section 25(5)(c) left in force"},
+  {"from_inst":"mwa/2011/7","src":"section/32/3","target":"section/30","kind":"repealed","why":"sections 26-30 omitted by anaw 2013/1 Sch. 5 para. 29(6) (1.10.2013); section 32(3) still names section 30"},
+  {"from_inst":"asc/2021/1","src":"section/1/d","target":"section/18","kind":"repealed","why":"overview; section 18 omitted by asc 2024/5 s. 3(1) (5.11.2026)"},
+  {"from_inst":"anaw/2018/1","src":"section/1/2","target":"section/3","kind":"repealed","why":"overview; section 3 repealed by the Act itself, s. 6(2)(a) (26.1.2019)"},
+  {"from_inst":"anaw/2018/1","src":"section/1/3","target":"section/5","kind":"repealed","why":"overview; section 5 repealed by the Act itself, s. 6(2)(b) (26.1.2019)"},
+  {"from_inst":"anaw/2013/4","src":"section/2/3","target":"section/2/2","kind":"repealed","why":"section 2(2) omitted by asc 2024/4 s. 12(1)(a) (25.6.2024); subsection (3) still says 'first renamed by subsection (2)'"}
+ ],
+ "numbering_exceptions": [["anaw/2016/1","section/147"],["anaw/2016/1","schedule/2/paragraph/4"],["mwa/2011/2","schedule"]]
+}
